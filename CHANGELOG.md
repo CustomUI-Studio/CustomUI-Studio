@@ -2,6 +2,20 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.20.2
+
+Correctifs et compléments pour les images et le menu Fichier (Backstage). Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Corrections
+
+- **Images appelées par `getImage`** : une image de la bibliothèque est désormais enregistrée dans le classeur (dossier `customUI/images`) même si aucun contrôle ne la désigne par l'attribut `image`. Il n'est plus nécessaire de l'affecter d'abord à un bouton pour que le code VBA la retrouve.
+- **Menu Fichier** : un rappel VBA (`getVisible`, `onAction`…) posé sur une commande native du menu Fichier (Accueil, Nouveau, Enregistrer…) est signalé comme une erreur avant l'enregistrement : Excel refuse ce ruban au chargement (erreur 0x80004005). Masquer une commande native par `visible="false"` reste possible.
+
+### Nouveautés
+
+- **Taille des images dans le menu Fichier** : relevée dans Excel, elle dépend du contrôle et non de l'image. Une image (`imageControl`), un lien ou un bouton sans bordure gardent la taille d'origine de l'image ; un bouton normal l'affiche en 16 × 16, un grand bouton ou l'élément principal d'un groupe en 32 × 32, une tâche en 64 × 64, toujours en carré.
+- L'aperçu du menu Fichier montre les images à ces tailles ; le panneau Propriétés indique, sous l'image, la taille qu'Excel affichera et la taille de l'image choisie ; le panneau Problèmes signale une image qui sera déformée (non carrée dans un bouton) ou floue (trop petite).
+
 ## 1.20.1
 
 Correctif de l'aperçu en direct : il montre le ruban comme Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
@@ -13,7 +27,7 @@ Correctif de l'aperçu en direct : il montre le ruban comme Excel. Les projets e
 - **Contrôle sans image** (bouton, bascule, menu, bouton fractionné, galerie) : aucune image, comme dans Excel ; en grande taille, l'emplacement de l'icône reste vide.
 - **Menu ou galerie avec une imageMso** : son image est affichée.
 - **Case à cocher** : décochée au départ, comme dans Excel.
-- **Icône manquante** : une image générique remplace l'icône dans l'aperçu, la structure, l'inspecteur et les catalogues.
+- **Icône manquante** : une image générique remplace l'icône « étincelles » dans l'aperçu, la structure, l'inspecteur et les catalogues.
 - **Structure du ruban** : les éléments du menu Fichier (Backstage) et chaque menu clic droit se replient.
 - **Panneau Propriétés** : son en-tête reste sur une ligne, avec le type de l'élément en majuscules (traduit en anglais) ; replié, toute la bande le rouvre, même en bas d'une longue page ; ouvert, un clic sur sa barre de titre le replie.
 
