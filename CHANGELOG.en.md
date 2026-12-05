@@ -2,6 +2,20 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.20.2
+
+Fixes and additions for images and the File menu (Backstage). Projects and workbooks from previous versions open and save as before.
+
+### Fixes
+
+- **Images called by `getImage`**: an image of the library is now saved in the workbook (`customUI/images` folder) even when no control refers to it through the `image` attribute. You no longer need to assign it to a button first for your VBA code to find it.
+- **File menu**: a VBA callback (`getVisible`, `onAction`…) set on a built-in File menu command (Home, New, Save…) is reported as an error before saving: Excel refuses such a ribbon when it loads (error 0x80004005). Hiding a built-in command with `visible="false"` is still possible.
+
+### New
+
+- **Image size in the File menu**: measured in Excel, it depends on the control, not on the image. An image (`imageControl`), a link or a borderless button keep the original size of the image; a normal button shows it at 16 × 16, a large button or the primary item of a group at 32 × 32, a task at 64 × 64, always as a square.
+- The File menu preview shows images at these sizes; the Properties panel shows, under the image, the size Excel will display and the size of the chosen image; the Problems panel reports an image that will be distorted (not square in a button) or blurry (too small).
+
 ## 1.20.1
 
 Live preview fix: it shows the ribbon as Excel does. Projects and workbooks from previous versions open and save as before.
@@ -13,7 +27,7 @@ Live preview fix: it shows the ribbon as Excel does. Projects and workbooks from
 - **Control without an image** (button, toggle button, menu, split button, gallery): no image, as in Excel; in large size, the icon space stays empty.
 - **Menu or gallery with an imageMso**: its image is shown.
 - **Check box**: unchecked at first, as in Excel.
-- **Missing icon**: a generic picture replaces the icon in the preview, the structure, the inspector and the catalogs.
+- **Missing icon**: a generic picture replaces the "sparkles" icon in the preview, the structure, the inspector and the catalogs.
 - **Ribbon structure**: File menu (Backstage) items and each right-click menu can be collapsed.
 - **Properties panel**: its header stays on one line, with the element type in capitals (translated); collapsed, the whole strip reopens it, even at the bottom of a long page; open, a click on its title bar collapses it.
 
