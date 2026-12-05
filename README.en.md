@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.1.exe"><b>Download CustomUI Studio 1.20.1</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.2.exe"><b>Download CustomUI Studio 1.20.2</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -134,7 +134,7 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 ### Portable version
 
-1. Download [`CustomUI.Studio.1.20.1.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.1.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
+1. Download [`CustomUI.Studio.1.20.2.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.2.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 2. Double-click the executable. No installation is required.
 
 > [!NOTE]
@@ -146,16 +146,16 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 <br>
 
-SHA-256 checksum for `CustomUI.Studio.1.20.1.exe`:
+SHA-256 checksum for `CustomUI.Studio.1.20.2.exe`:
 
 ```
-aabeee286d0797b144c1f2b785daa34a41c5b7cfa23fbffdd5c223392bf6f4ac
+5df269275fc5b23731a6b4c078896e69735f9a140f99b22c1aca7cb446b70559
 ```
 
 To verify it in PowerShell:
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.20.1.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.20.2.exe -Algorithm SHA256
 ```
 
 </details>
@@ -187,7 +187,7 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 
 ## Additional information
 
-- **Releases**: the current version is 1.20.1. Full release notes are available in the [changelog](CHANGELOG.md).
+- **Releases**: the current version is 1.20.2. Full release notes are available in the [changelog](CHANGELOG.md).
 - **Questions, suggestions, bugs**: open a ticket in the [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) tab of this repository.
 - **Privacy**: CustomUI Studio collects and transmits no data and works completely offline, including the AI Assistant: you copy the prompt into your own AI tool, or send it to an AI installed on your own computer. See the [privacy policy](CONFIDENTIALITE.md).
 - **Third-party components**: XML validation uses libxml2 (MIT license) via xmllint-wasm (MIT license). CustomUI schemas are copyright Microsoft Corporation.
