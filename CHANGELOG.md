@@ -2,6 +2,24 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.21.0
+
+Lecture du code VBA existant : le module `RibbonDESIGNER` est complété sans effacer votre code. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Nouveautés
+
+- **Code VBA du classeur** (panneau Callbacks VBA) : lisez le code VBA d'un classeur ouvert dans l'application, ou des modules exportés depuis l'éditeur VBA (`.bas`, `.cls`, `.frm`). Lecture seule : le classeur n'est jamais modifié. Un projet VBA verrouillé par un mot de passe n'est pas lu : exportez ses modules en `.bas`.
+- **`RibbonDESIGNER` complété** : le code écrit dans les procédures est gardé tel quel ; seuls les callbacks manquants sont ajoutés, et le code généré est rangé entre deux repères en commentaire. Un callback déjà écrit dans un autre module n'est pas généré une seconde fois. Avant l'export, un rapport montre ce qui est gardé, ajouté ou remplacé.
+- **Contrôle des signatures** : chaque callback du ruban est vérifié (nombre, ordre et type des paramètres qu'Excel transmet, relevés dans Excel). Une procédure manquante, une signature fausse ou un même nom dans deux modules sont signalés dans la liste du panneau et dans « Problèmes ».
+- **Macro `RemplacerModuleRibbonDESIGNER`** (remplace `ImporterModuleRibbonDESIGNER`) : elle sauvegarde l'ancien module dans `RibbonDESIGNER.ancien.bas`, le retire, puis importe le nouveau. À coller dans un autre module que `RibbonDESIGNER`.
+- Version de bureau : plusieurs modules choisis en une fois dans la boîte de dialogue de Windows.
+
+### Corrections
+
+- **Bouton bascule sans `getPressed`** : la procédure `<id>_GetPressed`, que le ruban n'appelait jamais, n'est plus générée. Le panneau Propriétés montre la vraie valeur du champ, avec un lien qui propose un nom. Sans `getPressed`, Excel gère seul l'état du bouton.
+- **Classeur ouvert, pas encore synchronisé** : revenir à l'Éditeur XML par le menu ne remplace plus le XML du classeur par celui du projet précédent. Une note du panneau Callbacks VBA rappelle de cliquer sur « Synchroniser ».
+- **Problèmes** : une erreur du code VBA porte une explication propre (le XML est correct, c'est la procédure VBA qu'il faut corriger).
+
 ## 1.20.2
 
 Correctifs et compléments pour les images et le menu Fichier (Backstage). Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
