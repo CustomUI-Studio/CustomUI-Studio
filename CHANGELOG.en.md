@@ -2,6 +2,24 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.21.0
+
+Reading your existing VBA code: the `RibbonDESIGNER` module is completed without erasing your code. Projects and workbooks from previous versions open and save as before.
+
+### New
+
+- **Workbook VBA code** (VBA Callbacks panel): read the VBA code of a workbook opened in the application, or modules exported from the VBA editor (`.bas`, `.cls`, `.frm`). Read only: the workbook is never modified. A VBA project locked with a password is not read: export its modules as `.bas` files.
+- **`RibbonDESIGNER` completed**: the code written in your procedures is kept as is; only the missing callbacks are added, and the generated code sits between two comment markers. A callback already written in another module is not generated a second time. Before exporting, a report shows what is kept, added or replaced.
+- **Signature check**: every ribbon callback is checked (number, order and type of the parameters Excel passes, measured in Excel). A missing procedure, a wrong signature or the same name in two modules is reported in the panel list and in "Problems".
+- **`RemplacerModuleRibbonDESIGNER` macro** (replaces `ImporterModuleRibbonDESIGNER`): it saves the previous module as `RibbonDESIGNER.ancien.bas`, removes it, then imports the new one. Paste it in a module other than `RibbonDESIGNER`.
+- Desktop version: several modules picked at once in the Windows file dialog.
+
+### Fixes
+
+- **Toggle button without `getPressed`**: the `<id>_GetPressed` procedure, which the ribbon never called, is no longer generated. The Properties panel shows the field's real value, with a link that suggests a name. Without `getPressed`, Excel manages the button state on its own.
+- **Opened workbook not yet synchronized**: going back to the XML editor from the menu no longer replaces the workbook XML with the previous project's. A note in the VBA Callbacks panel reminds you to click "Synchronize".
+- **Problems**: a VBA code error has its own explanation (the XML is correct, the VBA procedure is what needs fixing).
+
 ## 1.20.2
 
 Fixes and additions for images and the File menu (Backstage). Projects and workbooks from previous versions open and save as before.
