@@ -2,6 +2,16 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.21.2
+
+Le code VBA peut accompagner le projet, et les commandes d'Excel du menu Fichier se masquent depuis le panneau Propriétés. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Nouveautés
+
+- **Code VBA joint au projet** (panneau Callbacks VBA) : la case « Joindre le code VBA au projet » enregistre le code lu dans le fichier `.cuis` et dans les modèles de la bibliothèque. Un projet rouvert, ou créé depuis le modèle, retrouve son code : `RibbonDESIGNER.bas` est complété sans perdre vos procédures, et les autres modules sont proposés à l'export (le code de `ThisWorkbook` est à coller). Sans la case, rien n'est enregistré, comme avant. Le code n'est jamais exécuté par l'application.
+- **Avertissements** : une constante qui ressemble à un mot de passe ou à une clé est signalée (le fichier `.cuis` la contient en clair) ; un UserForm n'est pas joint. Relire le code du classeur remplace le code joint, et les modules différents sont nommés.
+- **Commandes d'Excel du menu Fichier** (panneau Propriétés du Backstage) : une case Visible et un libellé pour chacune des 13 commandes (Accueil, Nouveau, Ouvrir, Informations, Enregistrer…), avec « Tout masquer » et « Tout rétablir ». Une commande masquée se rétablit ici, ou par le lien sous l'aperçu.
+
 ## 1.21.1
 
 Correctif pour les images du menu Fichier (Backstage). Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
