@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.2.exe"><b>Download CustomUI Studio 1.20.2</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.0.exe"><b>Download CustomUI Studio 1.21.0</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -88,7 +88,8 @@ Right-click context menus require the CustomUI 2009 format.
 ### Generated VBA code
 
 - **Ready-to-use `RibbonDESIGNER` module**: every callback has the exact signature, complete with commented usage examples.
-- **One-macro import**: `ImporterModuleRibbonDESIGNER` inserts the module into your VBA project without duplicates.
+- **Your VBA code kept**: read the workbook code (or `.bas` files); `RibbonDESIGNER` is completed with the missing callbacks only, and the signature of every callback is checked.
+- **One-macro replacement**: `RemplacerModuleRibbonDESIGNER` saves the previous module, then imports the new one into your VBA project.
 - **"Apply to a new workbook…" and "Finish in Excel" guide**: the app creates the workbook and walks you through the remaining steps (importing modules, pasting a snippet, reopening). In the desktop version, modules are saved right next to the workbook and a button opens it directly in Excel.
 - **Keyboard shortcuts disabled or taken over**: Ctrl+C, Ctrl+V, F2… are disabled or assigned to one of your macros (`Application.OnKey`), then given back to Excel when the workbook loses focus or closes. The right-click "No copy and paste" preset can also disable the six copy-and-paste shortcuts.
 - **Control the ribbon from your macros**: check which properties of a control should be dynamically adjustable (label, enabled, visible, image…), then a single line of VBA is all you need:
@@ -134,7 +135,7 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 ### Portable version
 
-1. Download [`CustomUI.Studio.1.20.2.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.2.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
+1. Download [`CustomUI.Studio.1.21.0.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.0.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 2. Double-click the executable. No installation is required.
 
 > [!NOTE]
@@ -146,16 +147,16 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 <br>
 
-SHA-256 checksum for `CustomUI.Studio.1.20.2.exe`:
+SHA-256 checksum for `CustomUI.Studio.1.21.0.exe`:
 
 ```
-5df269275fc5b23731a6b4c078896e69735f9a140f99b22c1aca7cb446b70559
+45f33b01c704b676e1ecd33ea9ceca7773522fecdae7c51b0aaa3ffea77edf63
 ```
 
 To verify it in PowerShell:
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.20.2.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.21.0.exe -Algorithm SHA256
 ```
 
 </details>
@@ -187,7 +188,7 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 
 ## Additional information
 
-- **Releases**: the current version is 1.20.2. Full release notes are available in the [changelog](CHANGELOG.md).
+- **Releases**: the current version is 1.21.0. Full release notes are available in the [changelog](CHANGELOG.md).
 - **Questions, suggestions, bugs**: open a ticket in the [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) tab of this repository.
 - **Privacy**: CustomUI Studio collects and transmits no data and works completely offline, including the AI Assistant: you copy the prompt into your own AI tool, or send it to an AI installed on your own computer. See the [privacy policy](CONFIDENTIALITE.md).
 - **Third-party components**: XML validation uses libxml2 (MIT license) via xmllint-wasm (MIT license). CustomUI schemas are copyright Microsoft Corporation.
