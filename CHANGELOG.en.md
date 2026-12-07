@@ -2,6 +2,16 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.21.2
+
+VBA code can travel with the project, and Excel commands of the File menu can be hidden from the Properties panel. Projects and workbooks from previous versions open and save as before.
+
+### New
+
+- **VBA code attached to the project** (VBA Callbacks panel): the "Attach the VBA code to the project" box saves the code read in the `.cuis` file and in library templates. A project reopened, or created from the template, gets its code back: `RibbonDESIGNER.bas` is completed without losing your procedures, and the other modules are offered for export (the `ThisWorkbook` code is to be pasted). Without the box, nothing is saved, as before. The code is never run by the application.
+- **Warnings**: a constant that looks like a password or a key is reported (the `.cuis` file contains it in plain text); a UserForm is not attached. Reading the workbook code again replaces the attached code, and the modules that differ are named.
+- **Excel commands of the File menu** (Backstage Properties panel): a Visible box and a label for each of the 13 commands (Home, New, Open, Info, Save…), with "Hide all" and "Restore all". A hidden command is restored here, or through the link below the preview.
+
 ## 1.21.1
 
 Fix for File menu (Backstage) images. Projects and workbooks from previous versions open and save as before.
