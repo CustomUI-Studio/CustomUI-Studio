@@ -2,6 +2,16 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.21.1
+
+Fix for File menu (Backstage) images. Projects and workbooks from previous versions open and save as before.
+
+### Fixes
+
+- **Library images in the File menu**: the `image` field of the Properties panel now offers the list of library images, as it does for the ribbon. It used to be a text box: the typed file name (`Package-F.jpg`) did not designate the image, which was not shown and was reported as missing.
+- **File name linked**: an image designated by its file name (typed by hand or coming from an XML) is automatically linked to the library image, with a message; Ctrl+Z undoes the link.
+- **Deleting an image** from the library: it is also removed from the File menu elements that used it.
+
 ## 1.21.0
 
 Reading your existing VBA code: the `RibbonDESIGNER` module is completed without erasing your code. Projects and workbooks from previous versions open and save as before.
