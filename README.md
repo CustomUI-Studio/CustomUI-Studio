@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.2.exe"><b>Télécharger CustomUI Studio 1.20.2</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.0.exe"><b>Télécharger CustomUI Studio 1.21.0</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -88,7 +88,8 @@ Les menus clic droit demandent le format CustomUI 2009.
 ### Code VBA généré
 
 - **Module `RibbonDESIGNER` prêt à l'emploi** : chaque callback a la bonne signature, avec des exemples en commentaire.
-- **Import en une macro** : `ImporterModuleRibbonDESIGNER` place le module dans votre projet VBA, sans doublon.
+- **Votre code VBA gardé** : lisez le code du classeur (ou des fichiers `.bas`) ; `RibbonDESIGNER` est complété avec les seuls callbacks manquants, et la signature de chaque callback est contrôlée.
+- **Remplacement en une macro** : `RemplacerModuleRibbonDESIGNER` sauvegarde l'ancien module, puis importe le nouveau dans votre projet VBA.
 - **« Appliquer à un nouveau classeur… » et guide « Terminer dans Excel »** : l'application crée le classeur, puis montre les étapes qui restent (importer les modules, coller un extrait, rouvrir). Dans la version de bureau, les modules s'enregistrent à côté du classeur et un bouton l'ouvre dans Excel.
 - **Raccourcis clavier désactivés ou repris** : Ctrl+C, Ctrl+V, F2… sont désactivés ou confiés à une de vos macros (`Application.OnKey`), puis rendus à Excel quand le classeur perd la main ou se ferme. Le préréglage « Sans copier-coller » du clic droit peut désactiver aussi les six raccourcis du copier-coller.
 - **Ruban piloté par vos macros** : cochez les propriétés d'un contrôle qui doivent pouvoir changer (libellé, grisé, masqué, image…), puis une seule ligne suffit :
@@ -134,7 +135,7 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 ### Version portable
 
-1. Téléchargez [`CustomUI.Studio.1.20.2.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.20.2.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
+1. Téléchargez [`CustomUI.Studio.1.21.0.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.0.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 2. Double-cliquez dessus. Aucune installation n'est nécessaire.
 
 > [!NOTE]
@@ -146,16 +147,16 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 <br>
 
-Empreinte SHA-256 de `CustomUI.Studio.1.20.2.exe` :
+Empreinte SHA-256 de `CustomUI.Studio.1.21.0.exe` :
 
 ```
-5df269275fc5b23731a6b4c078896e69735f9a140f99b22c1aca7cb446b70559
+45f33b01c704b676e1ecd33ea9ceca7773522fecdae7c51b0aaa3ffea77edf63
 ```
 
 Pour la vérifier, dans PowerShell :
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.20.2.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.21.0.exe -Algorithm SHA256
 ```
 
 </details>
@@ -187,7 +188,7 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 
 ## Informations complémentaires
 
-- **Versions** : la version actuelle est la 1.20.2. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
+- **Versions** : la version actuelle est la 1.21.0. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
 - **Questions, suggestions, bugs** : ouvrez un ticket dans l'onglet [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) de ce dépôt.
 - **Confidentialité** : CustomUI Studio ne collecte et ne transmet aucune donnée, et fonctionne sans connexion à Internet, assistant IA compris : vous copiez la demande dans votre outil d'IA, ou vous l'envoyez à une IA installée sur votre propre ordinateur. Voir la [politique de confidentialité](CONFIDENTIALITE.md).
 - **Composants tiers** : la vérification du XML utilise libxml2 (licence MIT) par l'intermédiaire de xmllint-wasm (licence MIT). Les schémas CustomUI sont ceux de Microsoft Corporation.
