@@ -2,6 +2,15 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.21.3
+
+Fix for the File menu (Backstage). Projects and workbooks from previous versions open and save as before.
+
+### Fixes
+
+- **Two Excel commands added** to the Backstage Properties panel: "Get Add-ins" and "Feedback", which recently appeared in the File menu of Excel for Microsoft 365. They can be hidden and renamed like the others (15 commands instead of 13), and show at their place in the preview.
+- **Hand-written lines reported** in the Problems panel: an identifier that is not a File menu entry (for example `TabAddIns`, the ribbon "Add-ins" tab) is reported, because Excel then shows "Failed to find Office control by ID" on opening; an identifier that is accepted but has no effect (for example `OfficeFeedback`) is reported with the entry that works (`TabOfficeFeedback`). These reports do not prevent saving.
+
 ## 1.21.2
 
 VBA code can travel with the project, and Excel commands of the File menu can be hidden from the Properties panel. Projects and workbooks from previous versions open and save as before.
