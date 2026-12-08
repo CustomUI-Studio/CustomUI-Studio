@@ -2,6 +2,15 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.21.3
+
+Correctif du menu Fichier (Backstage). Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Corrections
+
+- **Deux commandes d'Excel ajoutées** au panneau Propriétés du Backstage : « Télécharger des compléments » et « Votre avis », apparues récemment dans le menu Fichier d'Excel pour Microsoft 365. Elles se masquent et se renomment comme les autres (15 commandes au lieu de 13), et figurent dans l'aperçu à leur place.
+- **Lignes écrites à la main signalées** dans le panneau Problèmes : un identifiant qui n'est pas une entrée du menu Fichier (par exemple `TabAddIns`, onglet « Compléments » du ruban) est signalé, car Excel affiche alors « Échec lors de la localisation du contrôle Office par ID » à l'ouverture ; un identifiant accepté mais sans effet (par exemple `OfficeFeedback`) est signalé avec l'entrée qui marche (`TabOfficeFeedback`). Ces signalements n'empêchent pas l'enregistrement.
+
 ## 1.21.2
 
 Le code VBA peut accompagner le projet, et les commandes d'Excel du menu Fichier se masquent depuis le panneau Propriétés. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
