@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.2.exe"><b>Télécharger CustomUI Studio 1.21.2</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.3.exe"><b>Télécharger CustomUI Studio 1.21.3</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -135,7 +135,7 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 ### Version portable
 
-1. Téléchargez [`CustomUI.Studio.1.21.2.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.2.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
+1. Téléchargez [`CustomUI.Studio.1.21.3.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.3.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 2. Double-cliquez dessus. Aucune installation n'est nécessaire.
 
 > [!NOTE]
@@ -147,16 +147,16 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 <br>
 
-Empreinte SHA-256 de `CustomUI.Studio.1.21.2.exe` :
+Empreinte SHA-256 de `CustomUI.Studio.1.21.3.exe` :
 
 ```
-a11da0eac0fe7d1740642a234edb34d7ff4dcf42fda8c26a9b2c98c0ffbe13ac
+b20e43fee46bab67fb63fb170ed3e42f708418391ca6fa13b102e9de4d9dd994
 ```
 
 Pour la vérifier, dans PowerShell :
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.21.2.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.21.3.exe -Algorithm SHA256
 ```
 
 </details>
@@ -182,13 +182,13 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 - La liste des commandes d'Excel des menus clic droit a été relevée dans Excel pour Microsoft 365, en français. Excel peut en afficher d'autres selon le contexte et la version.
 - En anglais, les noms des commandes d'Excel des menus clic droit et le module VBA généré restent en français.
 - Dans un complément `.xlam`, `ThisWorkbook` désigne le complément lui-même : le code généré utilise le classeur actif, et l'application signale le code des composants qui utilise `ThisWorkbook`.
-- L'assistant IA ne gère ni les composants de bibliothèque ni les images personnalisées ; dans le menu Fichier, il ne règle que les 13 commandes d'Excel relevées dans Excel pour Microsoft 365.
+- L'assistant IA ne gère ni les composants de bibliothèque ni les images personnalisées ; dans le menu Fichier, il ne règle que les 15 commandes d'Excel relevées dans Excel pour Microsoft 365.
 - IA sur cet ordinateur : il faut installer soi-même Ollama ou LM Studio et un modèle (gratuits). Un modèle d'au moins 7 milliards de paramètres est conseillé ; sur un ordinateur sans carte graphique adaptée, une demande peut prendre plusieurs minutes.
 - Raccourcis clavier : sans effet pendant la saisie dans une cellule et dans les boîtes de dialogue ; ce n'est pas une protection (macros désactivées, Excel garde ses raccourcis). L'extrait `ThisWorkbook` fourni est indispensable. Dans un complément, fermer le complément sans quitter Excel laisse les touches prises : appelez d'abord `RestaurerRaccourcis`.
 
 ## Informations complémentaires
 
-- **Versions** : la version actuelle est la 1.21.2. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
+- **Versions** : la version actuelle est la 1.21.3. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
 - **Questions, suggestions, bugs** : ouvrez un ticket dans l'onglet [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) de ce dépôt.
 - **Confidentialité** : CustomUI Studio ne collecte et ne transmet aucune donnée, et fonctionne sans connexion à Internet, assistant IA compris : vous copiez la demande dans votre outil d'IA, ou vous l'envoyez à une IA installée sur votre propre ordinateur. Voir la [politique de confidentialité](CONFIDENTIALITE.md).
 - **Composants tiers** : la vérification du XML utilise libxml2 (licence MIT) par l'intermédiaire de xmllint-wasm (licence MIT). Les schémas CustomUI sont ceux de Microsoft Corporation.
