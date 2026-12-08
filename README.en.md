@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.2.exe"><b>Download CustomUI Studio 1.21.2</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.3.exe"><b>Download CustomUI Studio 1.21.3</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -135,7 +135,7 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 ### Portable version
 
-1. Download [`CustomUI.Studio.1.21.2.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.2.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
+1. Download [`CustomUI.Studio.1.21.3.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.21.3.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 2. Double-click the executable. No installation is required.
 
 > [!NOTE]
@@ -147,16 +147,16 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 <br>
 
-SHA-256 checksum for `CustomUI.Studio.1.21.2.exe`:
+SHA-256 checksum for `CustomUI.Studio.1.21.3.exe`:
 
 ```
-a11da0eac0fe7d1740642a234edb34d7ff4dcf42fda8c26a9b2c98c0ffbe13ac
+b20e43fee46bab67fb63fb170ed3e42f708418391ca6fa13b102e9de4d9dd994
 ```
 
 To verify it in PowerShell:
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.21.2.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.21.3.exe -Algorithm SHA256
 ```
 
 </details>
@@ -182,13 +182,13 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 - The list of built-in Excel commands for right-click menus was cataloged in Excel for Microsoft 365 (French edition). Excel may display additional items depending on context and version.
 - When the interface is switched to English, built-in right-click menu command names and the generated VBA module remain in French.
 - In an `.xlam` add-in, `ThisWorkbook` refers to the add-in itself: generated code targets `ActiveWorkbook` instead, and the app warns you if a library component references `ThisWorkbook`.
-- The AI Assistant does not manage library components or custom images; in the File menu (Backstage), it covers the 13 built-in Excel commands cataloged from Excel for Microsoft 365.
+- The AI Assistant does not manage library components or custom images; in the File menu (Backstage), it covers the 15 built-in Excel commands cataloged from Excel for Microsoft 365.
 - AI on this computer: you install Ollama or LM Studio and a model yourself (both free). A model with at least 7 billion parameters is recommended; on a computer without a suitable graphics card, a request can take several minutes.
 - Keyboard shortcuts: no effect while typing in a cell or in dialog boxes; this is not a protection (with macros disabled, Excel keeps its shortcuts). The provided `ThisWorkbook` snippet is required. In an add-in, closing the add-in without quitting Excel leaves the keys taken: call `RestaurerRaccourcis` first.
 
 ## Additional information
 
-- **Releases**: the current version is 1.21.2. Full release notes are available in the [changelog](CHANGELOG.md).
+- **Releases**: the current version is 1.21.3. Full release notes are available in the [changelog](CHANGELOG.md).
 - **Questions, suggestions, bugs**: open a ticket in the [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) tab of this repository.
 - **Privacy**: CustomUI Studio collects and transmits no data and works completely offline, including the AI Assistant: you copy the prompt into your own AI tool, or send it to an AI installed on your own computer. See the [privacy policy](CONFIDENTIALITE.md).
 - **Third-party components**: XML validation uses libxml2 (MIT license) via xmllint-wasm (MIT license). CustomUI schemas are copyright Microsoft Corporation.
