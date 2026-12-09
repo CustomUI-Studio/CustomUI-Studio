@@ -2,6 +2,23 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.22.0
+
+L'assistant IA s'occupe aussi de la barre d'outils Accès rapide, et l'aperçu est plus proche d'Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Nouveautés
+
+- **Assistant IA : cible « Barre Accès rapide »** : l'IA peut ajouter, modifier, déplacer ou retirer des commandes d'Excel, des boutons et des séparateurs de la barre d'outils Accès rapide. Excel n'applique la barre que si `startFromScratch` est activé, ce qui masque aussi ses onglets : l'IA ne peut pas l'activer seule, une case le demande dans l'écran d'application. Au premier ajout, Annuler et Refaire sont gardés en tête (case cochée par défaut). Vérifié dans Excel réel.
+- **Assistant IA : icônes** : la demande copiée pour l'IA contient la liste des icônes `imageMso` vérifiées, par catégorie. Une icône inconnue est signalée avec les noms proches ; une icône absente est retirée avec un avertissement, sans faire refuser toute la réponse.
+- **Aperçu des galeries** : `rows`, `itemWidth` et `itemHeight` sont appliqués comme dans Excel (mesurés dans Excel réel) : nombre de lignes visibles avec barre de défilement, taille des cases, libellés à droite de l'image.
+- **Aperçu : bouton « Fenêtre étroite »** : pour un onglet qui contient un groupe `autoScale`, montre ses grands boutons passés en petits, comme dans une fenêtre d'Excel étroite.
+- **Aperçu : titre des séparateurs** : un séparateur de menu avec `title` s'affiche en en-tête de section, dans les menus du ruban et les menus clic droit.
+
+### Corrections
+
+- **Changement de langue** : le panneau Problèmes et la réponse de l'IA déjà vérifiée passent dans la nouvelle langue ; auparavant, ils restaient dans l'ancienne.
+- **Contrôles plus sûrs** : l'application refuse de placer un contrôle dans un contrôle qui n'en accepte pas (par exemple un bouton dans un bouton), ou une macro `onAction` sur un contrôle qui ne la déclenche pas.
+
 ## 1.21.4
 
 Correctifs : le code VBA est relu sur le disque, et plusieurs contrôles sont plus justes. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
