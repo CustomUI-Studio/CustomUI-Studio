@@ -2,6 +2,20 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.21.4
+
+Correctifs : le code VBA est relu sur le disque, et plusieurs contrôles sont plus justes. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Corrections
+
+- **Code VBA relu sur le disque** (panneau Callbacks VBA) : « Lire le code du classeur » relit le classeur tel qu'il est enregistré, sans le rouvrir et sans toucher à votre ruban. Auparavant, le code modifié dans Excel après l'ouverture n'apparaissait pas. Le panneau indique l'heure d'enregistrement du classeur lu, et le message nomme les modules modifiés depuis la lecture précédente.
+- **Votre code VBA n'est plus remplacé à l'enregistrement** : si le classeur a été modifié dans Excel depuis son ouverture, « Enregistrer Office » propose d'abord de le relire. Auparavant, l'enregistrement pouvait remettre l'ancien code VBA. Après l'enregistrement, l'application repart du fichier écrit. Un classeur déplacé ou supprimé est signalé, et l'application propose de le choisir à nouveau.
+- **Boutons radio du menu Fichier** : le contrôle des signatures attend `onAction(control, selectedId, selectedIndex)`, comme le code généré ; vérifié dans Excel réel. Auparavant, le code généré était signalé à tort.
+- **Projet en CustomUI 2006** : un menu Fichier ou des menus clic droit donnent un seul message clair, au lieu d'une série d'erreurs.
+- **Lanceur de boîte de dialogue en trop** dans un groupe : il est signalé, au lieu de disparaître du XML sans avertissement.
+- **Interface en anglais** : les derniers messages du contrôle du projet sont traduits.
+- **Assistant IA** : un défaut déjà présent dans le projet (par exemple un identifiant en double) ne fait plus refuser une modification qui ne le touche pas.
+
 ## 1.21.3
 
 Correctif du menu Fichier (Backstage). Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
