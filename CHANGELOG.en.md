@@ -2,6 +2,23 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.22.0
+
+The AI assistant also handles the Quick Access Toolbar, and the preview is closer to Excel. Projects and workbooks from previous versions open and save as before.
+
+### New
+
+- **AI assistant: "Quick Access Toolbar" target**: the AI can add, change, move or remove Excel commands, buttons and separators of the Quick Access Toolbar. Excel applies the toolbar only if `startFromScratch` is turned on, which also hides its tabs: the AI cannot turn it on by itself, a box on the apply screen asks for it. On the first addition, Undo and Redo are kept first (box ticked by default). Verified in real Excel.
+- **AI assistant: icons**: the request copied for the AI contains the list of verified `imageMso` icons, by category. An unknown icon is reported with close names; a missing icon is removed with a warning, without causing the whole answer to be refused.
+- **Gallery preview**: `rows`, `itemWidth` and `itemHeight` are applied as in Excel (measured in real Excel): number of visible rows with a scroll bar, cell size, labels to the right of the image.
+- **Preview: "Narrow window" button**: for a tab with an `autoScale` group, shows its large buttons turned into small ones, as in a narrow Excel window.
+- **Preview: separator titles**: a menu separator with `title` shows as a section heading, in ribbon menus and right-click menus.
+
+### Fixes
+
+- **Language change**: the Problems panel and the AI answer already checked switch to the new language; previously they stayed in the old one.
+- **Safer checks**: the application refuses to place a control inside a control that does not accept one (for example a button in a button), or an `onAction` macro on a control that does not run it.
+
 ## 1.21.4
 
 Fixes: VBA code is read again from disk, and several checks are more accurate. Projects and workbooks from previous versions open and save as before.
