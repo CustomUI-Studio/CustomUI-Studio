@@ -2,6 +2,20 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.21.4
+
+Fixes: VBA code is read again from disk, and several checks are more accurate. Projects and workbooks from previous versions open and save as before.
+
+### Fixes
+
+- **VBA code read again from disk** (VBA Callbacks panel): "Read the workbook code" reads the workbook as saved, without reopening it and without touching your ribbon. Previously, code changed in Excel after opening did not show. The panel shows when the workbook read was saved, and the message names the modules changed since the previous reading.
+- **Your VBA code is no longer replaced on save**: if the workbook was changed in Excel since it was opened, "Save to Office" first offers to read it again. Previously, saving could put the old VBA code back. After saving, the application continues from the file written. A moved or deleted workbook is reported, and the application offers to choose it again.
+- **File menu radio buttons**: the signature check expects `onAction(control, selectedId, selectedIndex)`, like the generated code; verified in real Excel. Previously, the generated code was wrongly reported.
+- **CustomUI 2006 project**: a File menu or right-click menus give a single clear message instead of a series of errors.
+- **Extra dialog box launcher** in a group: it is reported instead of disappearing from the XML without warning.
+- **English interface**: the last project check messages are translated.
+- **AI assistant**: a problem already present in the project (for example a duplicate identifier) no longer causes a change that does not touch it to be refused.
+
 ## 1.21.3
 
 Fix for the File menu (Backstage). Projects and workbooks from previous versions open and save as before.
