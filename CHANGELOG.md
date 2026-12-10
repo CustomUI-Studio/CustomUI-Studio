@@ -2,6 +2,17 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.22.1
+
+Correctifs de l'aperçu du ruban. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Corrections
+
+- **Onglet Dessin** : les outils de dessin (sélection, lasso, gomme, stylos, surligneurs) et le bouton « Ajouter » s'affichent dans l'aperçu, comme dans Excel. Auparavant, le groupe « Outils de dessin » n'était qu'un cadre vide. Ces outils sont réglés par chaque utilisateur et n'ont pas d'identifiant `idMso` propre : l'aperçu les dessine, et le groupe se copie toujours en entier (`GroupDrawingTools`).
+- **Onglet Compléments** : un cadre explique que son contenu dépend des compléments installés sur chaque poste et qu'il n'est visible que dans Excel. Auparavant, l'aperçu rétrécissait et la feuille remontait.
+- **Retour à votre onglet** : après avoir affiché un onglet d'Excel (Accueil, Dessin…), un clic sur votre onglet, dans l'aperçu ou dans la Structure du ruban, le réaffiche. Auparavant, il fallait cliquer ailleurs. La barre d'onglets défile jusqu'à l'onglet affiché.
+- **Hauteur du ruban** : tous les onglets ont la même hauteur dans l'aperçu, y compris un onglet tout juste créé et l'onglet Aide ; changer d'onglet ne fait plus bouger la feuille.
+
 ## 1.22.0
 
 L'assistant IA s'occupe aussi de la barre d'outils Accès rapide, et l'aperçu est plus proche d'Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
