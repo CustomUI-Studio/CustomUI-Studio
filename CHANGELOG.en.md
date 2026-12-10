@@ -2,6 +2,17 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.22.1
+
+Ribbon preview fixes. Projects and workbooks from previous versions open and save as before.
+
+### Fixes
+
+- **Draw tab**: the drawing tools (select, lasso, eraser, pens, highlighters) and the "Add" button are shown in the preview, as in Excel. Previously, the "Drawing Tools" group was only an empty frame. These tools are set by each user and have no `idMso` of their own: the preview draws them, and the group is still copied as a whole (`GroupDrawingTools`).
+- **Add-ins tab**: a frame explains that its content depends on the add-ins installed on each computer and that it is only visible in Excel. Previously, the preview shrank and the sheet moved up.
+- **Back to your tab**: after showing an Excel tab (Home, Draw…), one click on your tab, in the preview or in the Ribbon structure, shows it again. Previously, you had to click elsewhere. The tab bar scrolls to the tab shown.
+- **Ribbon height**: all tabs have the same height in the preview, including a newly created tab and the Help tab; switching tabs no longer moves the sheet.
+
 ## 1.22.0
 
 The AI assistant also handles the Quick Access Toolbar, and the preview is closer to Excel. Projects and workbooks from previous versions open and save as before.
