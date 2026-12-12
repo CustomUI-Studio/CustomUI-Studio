@@ -2,6 +2,20 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.22.2
+
+The application now works entirely without the Internet, and the ribbon preview looks more like Excel. Projects and workbooks from previous versions open and save as before.
+
+### Fixes
+
+- **No more Internet connections**: the XML editor, the VBA code view and the fonts are now included in the application. In previous versions, the code editor was downloaded from cdn.jsdelivr.net and the fonts from Google: without a connection, the XML editor and the VBA code were not displayed. Your projects were not sent, but these services could see your computer's IP address. The application now blocks all Internet access. The optional AI installed on your computer can still be used.
+
+### Ribbon preview
+
+- **Excel's layout**: the ribbon and the Quick Access Toolbar form one block with rounded corners, a margin and a drop shadow.
+- **Readability**: tabs, labels and group names are black, the lines between groups and under the ribbon are more visible, and the arrow of the Quick Access Toolbar is the one from Excel.
+- **Height**: the ribbon has the same height as in Excel. A tab wider than the preview stays slightly taller because of its scroll bar.
+
 ## 1.22.1
 
 Ribbon preview fixes. Projects and workbooks from previous versions open and save as before.
