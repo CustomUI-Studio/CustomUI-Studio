@@ -2,6 +2,20 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.22.2
+
+L'application fonctionne entièrement sans Internet, et l'aperçu du ruban ressemble davantage à Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Corrections
+
+- **Plus aucune connexion à Internet** : l'éditeur XML, l'affichage du code VBA et les polices sont maintenant fournis avec l'application. Dans les versions précédentes, l'éditeur de code était téléchargé depuis cdn.jsdelivr.net et les polices depuis Google : sans connexion, l'éditeur XML et le code VBA ne s'affichaient pas. Vos projets n'étaient pas envoyés, mais ces services pouvaient voir l'adresse IP de votre ordinateur. L'application bloque désormais tout accès à Internet. L'IA installée sur votre ordinateur, facultative, reste utilisable.
+
+### Aperçu du ruban
+
+- **Présentation d'Excel** : le ruban et la barre d'outils Accès rapide forment un bloc aux coins arrondis, avec une marge et une ombre portée.
+- **Lisibilité** : les onglets, les libellés et les noms de groupes sont en noir, les traits entre les groupes et sous le ruban sont plus marqués, et la flèche de la barre Accès rapide est celle d'Excel.
+- **Hauteur** : le ruban a la hauteur de celui d'Excel. Un onglet plus large que l'aperçu reste un peu plus haut, à cause de sa barre de défilement.
+
 ## 1.22.1
 
 Correctifs de l'aperçu du ruban. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
