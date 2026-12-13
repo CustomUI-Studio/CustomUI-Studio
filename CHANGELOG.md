@@ -2,6 +2,19 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.23.2
+
+L'aperçu du ruban place maintenant les conteneurs comme Excel. Les projets, les classeurs et le XML produit ne changent pas.
+
+### Corrections
+
+- **Grand contrôle dans un conteneur** : un menu ou un bouton de taille « Grande » placé dans un conteneur s'affiche en grand dans l'aperçu, sur toute la hauteur du groupe, et la suite passe dans la colonne suivante. L'aperçu le montrait petit, alors qu'Excel l'affiche en grand.
+- **Conteneur vertical** : il prend toujours toute la hauteur du groupe, puis passe à la colonne suivante après trois contrôles.
+- **Galerie vide** : sa flèche s'affiche dans l'aperçu.
+- **Nouveau menu dynamique** : ajouté dans un conteneur, il est créé en taille « Normale ». Directement dans un groupe, il reste en « Grande ».
+
+Dispositions mesurées dans Excel réel, en CustomUI 2006 et 2009.
+
 ## 1.23.1
 
 Les boutons fractionnés se règlent enfin comme les autres, et les commandes d'Excel ne bloquent plus l'export à tort. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
