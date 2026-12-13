@@ -2,6 +2,17 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.23.1
+
+Les boutons fractionnés se règlent enfin comme les autres, et les commandes d'Excel ne bloquent plus l'export à tort. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Corrections
+
+- **Bouton fractionné** : son libellé et son image se règlent directement dans le panneau Propriétés. Il est créé complet, avec son bouton et son menu ; un bouton fractionné incomplet se répare avec « Compléter ».
+- **Commandes d'Excel fractionnées** (Coller, Bordures, Fusionner et centrer…) : elles ne bloquent plus l'export. Vérifié dans Excel réel.
+- **Commande d'Excel saisie à la main (idMso)** : l'export n'est plus bloqué. L'identifiant, le libellé et l'image de départ du contrôle s'effacent au profit de ceux d'Excel, et reviennent si vous effacez la commande. Un projet existant qui contient l'erreur la garde : « Utiliser la commande d'Excel » la corrige en un clic.
+- **Macro qu'Excel n'appelle pas** : quand un bouton, un bouton bascule ou une case à cocher d'un groupe porte une commande d'Excel, Excel exécute cette commande et ignore la macro. L'application le signale et propose de retirer la macro. Vérifié dans Excel réel.
+
 ## 1.23.0
 
 On construit maintenant son ruban par clic droit, directement dans l'aperçu, et l'écran laisse plus de place au travail. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
