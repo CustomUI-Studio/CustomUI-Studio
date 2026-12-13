@@ -2,6 +2,23 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.23.0
+
+On construit maintenant son ruban par clic droit, directement dans l'aperçu, et l'écran laisse plus de place au travail. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Nouveautés
+
+- **Clic droit dans l'aperçu** : sur un onglet, un groupe, un contrôle, une entrée de menu ou l'aperçu d'un menu clic droit, choisissez quoi ajouter dans l'élément ou après lui, ou cherchez une commande d'Excel. Dupliquer, Copier, Coller et Supprimer sont au même endroit. Un ajout impossible est grisé, avec la raison. Au clavier : touche Menu ou Maj+F10. Vérifié dans Excel réel.
+- **Espace de travail repliable** : la colonne de gauche se réduit à une bande d'icônes pour élargir l'aperçu ; votre choix est gardé d'une ouverture à l'autre.
+- **Aperçu du Backstage toujours affiché** : il reste visible sous l'aperçu du ruban, sur la dernière page regardée, et se replie par sa barre de titre. Auparavant, il disparaissait dès qu'on travaillait sur le ruban.
+
+### Corrections
+
+- **Message « ID de contrôle Office inconnu » dans Excel** : les boutons bascule et les menus dynamiques ajoutés recevaient une image qu'Excel ne connaît pas, et les commandes d'Excel ajoutées au Menu Office (Office 2007) aussi. Un projet existant garde ses images : si Excel affiche ce message, choisissez une autre image, ou effacez-la pour une commande du Menu Office.
+- **Menu dynamique** : l'ajout d'un contrôle y fonctionne de nouveau ; il était refusé depuis la 1.22.0, alors que l'application annonçait un succès.
+- **Menu Office (Office 2007)** : les contrôles d'un sous-menu s'ajoutent au bon endroit, et se sélectionnent, se modifient et se suppriment.
+- **Modification refusée** : la raison s'affiche, à la place d'un faux message de succès.
+
 ## 1.22.2
 
 L'application fonctionne entièrement sans Internet, et l'aperçu du ruban ressemble davantage à Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
