@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.22.2.exe"><b>Download CustomUI Studio 1.22.2</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.23.0.exe"><b>Download CustomUI Studio 1.23.0</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -48,6 +48,7 @@ CustomUI Studio solves the problem at the source. You build the ribbon visually,
 - **Drag and drop**: reorder tabs, groups, and controls with your mouse in the Ribbon Structure tree.
 - **Duplicate, copy, paste** (Ctrl+D, Ctrl+C, Ctrl+V) any tab, group, or control, even across projects: the copy receives its own unique IDs and VBA procedures.
 - **Live preview, just like Excel**: drop-downs, menus, and tooltips can be tested on hover.
+- **Add by right-click**: in the preview, right-clicking a tab, a group, a control, or a menu offers what can be added inside or after it.
 - **Icons**: categorized `imageMso` library with search, your own custom images, and a catalog of built-in Excel commands (Save, Copy, AutoSum…). When Excel is installed, the preview renders authentic Excel icons.
 - **Two ribbon formats**: CustomUI 2006 (Office 2007) and CustomUI 2009 (Office 2010 and later).
 - **Contextual tabs and Backstage**: extend the tabs Excel displays for a table, chart, or picture, and design the File menu (Backstage) directly in the editor with a preview close to Excel 365: built-in Excel commands, visibility toggles, renames, and placement of every added item. A File menu can also be saved to the library as a reusable component; the "Backstage – Administration" component is included.
@@ -135,7 +136,7 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 ### Portable version
 
-1. Download [`CustomUI.Studio.1.22.2.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.22.2.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
+1. Download [`CustomUI.Studio.1.23.0.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.23.0.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 2. Double-click the executable. No installation is required.
 
 > [!NOTE]
@@ -147,16 +148,16 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 <br>
 
-SHA-256 checksum for `CustomUI.Studio.1.22.2.exe`:
+SHA-256 checksum for `CustomUI.Studio.1.23.0.exe`:
 
 ```
-77e6f832ce86360d5da7b5e43f2440ed33688aac5992e066d4f278900fc2f58b
+f323e604c36497baebda1400055f0eaad5c8368d859400c289ab1ef1cc1e2289
 ```
 
 To verify it in PowerShell:
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.22.2.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.23.0.exe -Algorithm SHA256
 ```
 
 </details>
@@ -188,7 +189,7 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 
 ## Additional information
 
-- **Releases**: the current version is 1.22.2. Full release notes are available in the [changelog](CHANGELOG.md).
+- **Releases**: the current version is 1.23.0. Full release notes are available in the [changelog](CHANGELOG.md).
 - **Questions, suggestions, bugs**: open a ticket in the [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) tab of this repository.
 - **Privacy**: CustomUI Studio collects and transmits no data and works completely offline, including the AI Assistant: you copy the prompt into your own AI tool, or send it to an AI installed on your own computer. See the [privacy policy](CONFIDENTIALITE.md).
 - **Third-party components**: XML validation uses libxml2 (MIT license) via xmllint-wasm (MIT license). CustomUI schemas are copyright Microsoft Corporation.
