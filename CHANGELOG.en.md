@@ -2,6 +2,23 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.23.0
+
+You can now build your ribbon by right-clicking directly in the preview, and the screen leaves more room for your work. Projects and workbooks from previous versions open and save as before.
+
+### New
+
+- **Right-click in the preview**: on a tab, a group, a control, a menu item or the preview of a right-click menu, choose what to add inside the element or after it, or search for an Excel command. Duplicate, Copy, Paste and Delete are in the same place. An addition that is not possible is greyed out, with the reason. Keyboard: Menu key or Shift+F10. Verified in real Excel.
+- **Collapsible workspace**: the left column shrinks to a strip of icons to widen the preview; your choice is kept from one session to the next.
+- **Backstage preview always displayed**: it stays visible under the ribbon preview, on the last page viewed, and collapses with its title bar. Previously, it disappeared as soon as you worked on the ribbon.
+
+### Fixes
+
+- **"Unknown Office control ID" message in Excel**: toggle buttons and dynamic menus were added with an image that Excel does not know, and so were Excel commands added to the Office Menu (Office 2007). An existing project keeps its images: if Excel displays this message, choose another image, or clear it for an Office Menu command.
+- **Dynamic menu**: adding a control to it works again; it had been refused since 1.22.0, although the application reported success.
+- **Office Menu (Office 2007)**: controls of a submenu are added in the right place, and can be selected, edited and deleted.
+- **Refused change**: the reason is displayed instead of a false success message.
+
 ## 1.22.2
 
 The application now works entirely without the Internet, and the ribbon preview looks more like Excel. Projects and workbooks from previous versions open and save as before.
