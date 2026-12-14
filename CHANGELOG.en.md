@@ -2,6 +2,22 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.24.0
+
+A toggle button can now have two custom images, and the gallery preview matches Excel. Projects and workbooks from previous versions open and save as before.
+
+### New
+
+- **Toggle button, one image per state**: choose "Released image" and "Pressed image" from your library, PNG and transparency included. The application generates the `ImagesBascule.bas` module, to import into the workbook together with `RibbonDESIGNER.bas`. In the preview, clicking the button shows both states. Verified in real Excel.
+
+### Fixes
+
+- **Gallery in the preview**: images are shown at their own size, with the columns, the width and the bottom buttons laid out as in Excel. An item without a label no longer shows "List item". Layouts measured in real Excel.
+- **Images returned by your macros**: the application reports a `getImage` that returns the name of an image in your library (Excel does not show it), and a toggle button macro that does not redraw the button.
+- **Container or button group just added**: no more warning as soon as it is created. For an Office control, only the command still to be entered is reported. In an older project, "Remove the label" fixes the warning in one click.
+
+The `ImagesBascule.bas` module works in Excel for Windows, not in Excel for Mac. It has not been tried in Excel 2007.
+
 ## 1.23.2
 
 The ribbon preview now lays out containers the way Excel does. Projects, workbooks and the generated XML do not change.
