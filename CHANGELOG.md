@@ -2,6 +2,21 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.24.1
+
+Cette version corrige le module VBA du bouton bascule à deux images, ajouté dans la 1.24.0. Si vous avez utilisé cette nouveauté, refaites le module (voir plus bas). Le reste ne change pas.
+
+### Corrections
+
+- **Module `ImagesBascule.bas` enregistré en entier** : Excel tronquait une partie du code des images à l'enregistrement du classeur. Le bouton fonctionnait, mais CustomUI Studio ne pouvait plus lire le code VBA du classeur, et Excel pouvait planter en recompilant ce code, par exemple avec une autre version d'Office. Corrigé et vérifié dans Excel réel.
+- **Plus de lignes rouges au format 2009** : les déclarations destinées à Excel 2007, que l'éditeur VBA affiche en rouge, ne sont plus écrites dans un ruban 2009 (Office 2010 et suivants). Au format 2006, elles restent nécessaires et un commentaire l'explique.
+
+### Classeurs faits avec la 1.24.0
+
+1. Ouvrez votre projet dans la 1.24.1 et exportez de nouveau `ImagesBascule.bas` (panneau Callbacks VBA).
+2. Dans l'éditeur VBA d'Excel, supprimez l'ancien module `ImagesBascule` et importez le nouveau.
+3. Enregistrez le classeur.
+
 ## 1.24.0
 
 On peut maintenant donner deux images personnelles à un bouton bascule, et l'aperçu des galeries est celui d'Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
