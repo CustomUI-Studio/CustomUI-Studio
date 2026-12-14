@@ -2,6 +2,22 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.24.0
+
+On peut maintenant donner deux images personnelles à un bouton bascule, et l'aperçu des galeries est celui d'Excel. Les projets et les classeurs des versions précédentes s'ouvrent et s'enregistrent comme avant.
+
+### Nouveauté
+
+- **Bouton bascule, une image par état** : choisissez « Image relâché » et « Image enfoncé » dans votre bibliothèque, PNG et transparence compris. L'application génère le module `ImagesBascule.bas`, à importer dans le classeur avec `RibbonDESIGNER.bas`. Dans l'aperçu, un clic sur le bouton montre les deux états. Vérifié dans Excel réel.
+
+### Corrections
+
+- **Galerie dans l'aperçu** : les images s'affichent à leur taille, avec les colonnes, la largeur et les boutons du bas comme dans Excel. Un élément sans libellé n'affiche plus « Élément de liste ». Dispositions mesurées dans Excel réel.
+- **Images renvoyées par vos macros** : l'application signale un `getImage` qui renvoie le nom d'une image de votre bibliothèque (Excel ne l'affiche pas), et une macro de bouton bascule qui ne redessine pas le bouton.
+- **Conteneur ou groupe de boutons ajouté** : plus d'avertissement dès la création. Pour un Contrôle Office, seule la commande à indiquer est signalée. Sur un ancien projet, « Retirer le libellé » corrige l'avertissement en un clic.
+
+Le module `ImagesBascule.bas` fonctionne dans Excel pour Windows, pas dans Excel pour Mac. Il n'a pas été essayé dans Excel 2007.
+
 ## 1.23.2
 
 L'aperçu du ruban place maintenant les conteneurs comme Excel. Les projets, les classeurs et le XML produit ne changent pas.
