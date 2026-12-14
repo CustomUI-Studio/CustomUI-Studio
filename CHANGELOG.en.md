@@ -2,6 +2,21 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.24.1
+
+This version fixes the VBA module of the two-image toggle button, added in 1.24.0. If you used that feature, replace the module (see below). Nothing else changes.
+
+### Fixes
+
+- **`ImagesBascule.bas` module saved in full**: Excel cut off part of the image code when saving the workbook. The button worked, but CustomUI Studio could no longer read the workbook's VBA code, and Excel could crash when recompiling that code, for example with another version of Office. Fixed and verified in real Excel.
+- **No more red lines in the 2009 format**: the declarations meant for Excel 2007, which the VBA editor shows in red, are no longer written for a 2009 ribbon (Office 2010 and later). In the 2006 format they are still needed, and a comment explains why.
+
+### Workbooks made with 1.24.0
+
+1. Open your project in 1.24.1 and export `ImagesBascule.bas` again (VBA Callbacks panel).
+2. In Excel's VBA editor, remove the old `ImagesBascule` module and import the new one.
+3. Save the workbook.
+
 ## 1.24.0
 
 A toggle button can now have two custom images, and the gallery preview matches Excel. Projects and workbooks from previous versions open and save as before.
