@@ -2,6 +2,20 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.25.0
+
+Right-click in the preview now also works on the Quick Access Toolbar and the File menu (Backstage). Projects, workbooks, and the generated XML are unchanged.
+
+### New
+
+- **Quick Access Toolbar, right-click**: in the preview, "Add a button…" opens the Properties panel ready for the addition, and "Remove from the toolbar" removes the chosen item. Clicking a toolbar button now selects that button alone. Verified in real Excel.
+- **File menu (Backstage), right-click**: on an Excel command, "Hide" (and "Restore or rename…"); on a tab, a column, a group, or a control, "Add inside", "Add after", and "Delete". Only the elements allowed at that place are offered. An empty part of a group is shown with a dotted outline so it can be chosen. Verified in real Excel.
+- From the keyboard: Menu key or Shift+F10 on the active item.
+
+### Fix
+
+- **Hidden Excel commands**: the sentence that lists them under the Backstage preview is no longer split across several lines.
+
 ## 1.24.1
 
 This version fixes the VBA module of the two-image toggle button, added in 1.24.0. If you used that feature, replace the module (see below). Nothing else changes.
