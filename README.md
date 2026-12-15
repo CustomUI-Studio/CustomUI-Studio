@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.24.1.exe"><b>Télécharger CustomUI Studio 1.24.1</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.25.0.exe"><b>Télécharger CustomUI Studio 1.25.0</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -48,7 +48,7 @@ CustomUI Studio règle le problème à la source. Vous construisez le ruban visu
 - **Glisser-déposer** : réorganisez onglets, groupes et contrôles à la souris dans la Structure du ruban.
 - **Dupliquer, copier, coller** (Ctrl+D, Ctrl+C, Ctrl+V) un onglet, un groupe ou un contrôle, aussi d'un projet à l'autre : la copie reçoit ses propres identifiants et ses propres procédures VBA.
 - **Aperçu en direct, comme dans Excel** : listes, menus et info-bulles se testent au survol.
-- **Ajout par clic droit** : dans l'aperçu, un clic droit sur un onglet, un groupe, un contrôle ou un menu propose ce que l'on peut ajouter dedans ou après.
+- **Ajout par clic droit** : dans l'aperçu, un clic droit sur un onglet, un groupe, un contrôle ou un menu propose ce que l'on peut ajouter dedans ou après. Il marche aussi sur la barre d'outils Accès rapide (ajouter un bouton, en retirer un) et dans le menu Fichier (masquer une commande d'Excel, ajouter ou supprimer un élément).
 - **Icônes** : bibliothèque imageMso classée par catégorie avec recherche, vos propres images (y compris une image par état pour un bouton bascule), et catalogue des commandes natives d'Excel (Enregistrer, Copier, Somme automatique…). Avec Excel installé, l'aperçu affiche les vraies icônes d'Excel.
 - **Deux formats de ruban** : CustomUI 2006 (Office 2007) et CustomUI 2009 (Office 2010 et versions suivantes).
 - **Onglets contextuels et Backstage** : complétez les onglets qu'Excel affiche pour un tableau, un graphique ou une image, et construisez le menu Fichier (Backstage) dans l'éditeur, avec un aperçu proche d'Excel 365 : commandes d'Excel, masquages, renommages et place de chaque élément ajouté. Un menu Fichier se range aussi dans la bibliothèque comme composant ; le composant « Backstage – Administration » est fourni.
@@ -136,7 +136,7 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 ### Version portable
 
-1. Téléchargez [`CustomUI.Studio.1.24.1.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.24.1.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
+1. Téléchargez [`CustomUI.Studio.1.25.0.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.25.0.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 2. Double-cliquez dessus. Aucune installation n'est nécessaire.
 
 > [!NOTE]
@@ -148,16 +148,16 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 <br>
 
-Empreinte SHA-256 de `CustomUI.Studio.1.24.1.exe` :
+Empreinte SHA-256 de `CustomUI.Studio.1.25.0.exe` :
 
 ```
-28bb5c2e6f170e72ba5a1d8a2f1d016c06c4ceb02ae3846449c368885c20bb82
+4bb2c01e5cd7d48db1c1542b779519e45e6817be901a0ff4bb7c7f313d028e36
 ```
 
 Pour la vérifier, dans PowerShell :
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.24.1.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.25.0.exe -Algorithm SHA256
 ```
 
 </details>
@@ -189,7 +189,7 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 
 ## Informations complémentaires
 
-- **Versions** : la version actuelle est la 1.24.1. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
+- **Versions** : la version actuelle est la 1.25.0. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
 - **Questions, suggestions, bugs** : ouvrez un ticket dans l'onglet [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) de ce dépôt.
 - **Confidentialité** : CustomUI Studio ne collecte et ne transmet aucune donnée, et fonctionne sans connexion à Internet, assistant IA compris : vous copiez la demande dans votre outil d'IA, ou vous l'envoyez à une IA installée sur votre propre ordinateur. Voir la [politique de confidentialité](CONFIDENTIALITE.md).
 - **Composants tiers** : la vérification du XML utilise libxml2 (licence MIT) par l'intermédiaire de xmllint-wasm (licence MIT). Les schémas CustomUI sont ceux de Microsoft Corporation.
