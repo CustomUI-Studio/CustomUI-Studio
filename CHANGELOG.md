@@ -2,6 +2,20 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.25.0
+
+Le clic droit de l'aperçu s'étend à la barre d'outils Accès rapide et au menu Fichier (Backstage). Les projets, les classeurs et le XML produit ne changent pas.
+
+### Nouveautés
+
+- **Barre d'outils Accès rapide, clic droit** : dans l'aperçu, « Ajouter un bouton… » ouvre le panneau Propriétés prêt pour l'ajout, et « Supprimer de la barre » retire l'élément désigné. Un clic sur un bouton de la barre le sélectionne seul. Vérifié dans Excel réel.
+- **Menu Fichier (Backstage), clic droit** : sur une commande d'Excel, « Masquer » (et « Rétablir ou renommer… ») ; sur un onglet, une colonne, un groupe ou un contrôle, « Ajouter dans », « Ajouter après » et « Supprimer ». Seuls les éléments permis à cet endroit sont proposés. Une partie vide d'un groupe s'affiche en pointillé pour pouvoir la désigner. Vérifié dans Excel réel.
+- Au clavier : touche Menu ou Maj+F10 sur l'élément actif.
+
+### Correction
+
+- **Commandes d'Excel masquées** : la phrase qui les liste sous l'aperçu du Backstage n'est plus coupée sur plusieurs lignes.
+
 ## 1.24.1
 
 Cette version corrige le module VBA du bouton bascule à deux images, ajouté dans la 1.24.0. Si vous avez utilisé cette nouveauté, refaites le module (voir plus bas). Le reste ne change pas.
