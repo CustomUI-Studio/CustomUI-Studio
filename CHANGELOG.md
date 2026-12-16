@@ -2,6 +2,21 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.25.1
+
+L'aperçu du menu Fichier (Backstage) suit mieux la disposition d'Excel. Les projets, les classeurs et le XML produit ne changent pas.
+
+### Corrections
+
+- **Cadre de groupe** : sans bordure, comme dans Excel ; son titre est un texte simple et ses éléments sont décalés en dessous.
+- **`expand`** : une zone de texte ou une liste avec `expand="horizontal"` s'étire jusqu'au bord de la colonne ; un cadre ou un conteneur remplit la largeur de son parent.
+- **`align` d'un conteneur de disposition** : `align="center"` centre ses éléments dans la largeur du groupe, comme dans Excel.
+- **Largeur des colonnes** : `firstColumnMinWidth`, `firstColumnMaxWidth`, `secondColumnMinWidth` et `secondColumnMaxWidth` (en pixels) sont appliqués ; une colonne ne devient jamais plus étroite que son contenu.
+- **Liste déroulante** : aussi large que son plus long choix.
+- **Inspecteur** : une aide explique `expand`, `layoutChildren`, `align`, `alignLabel` (sans effet visible dans Excel 365) et les largeurs de colonnes (pixels ou pour cent).
+
+Relevés faits dans Excel réel.
+
 ## 1.25.0
 
 Le clic droit de l'aperçu s'étend à la barre d'outils Accès rapide et au menu Fichier (Backstage). Les projets, les classeurs et le XML produit ne changent pas.
