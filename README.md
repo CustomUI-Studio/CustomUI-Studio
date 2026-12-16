@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.25.0.exe"><b>Télécharger CustomUI Studio 1.25.0</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.25.1.exe"><b>Télécharger CustomUI Studio 1.25.1</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -136,7 +136,7 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 ### Version portable
 
-1. Téléchargez [`CustomUI.Studio.1.25.0.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.25.0.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
+1. Téléchargez [`CustomUI.Studio.1.25.1.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.25.1.exe) depuis la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 2. Double-cliquez dessus. Aucune installation n'est nécessaire.
 
 > [!NOTE]
@@ -148,16 +148,16 @@ Quand vous cliquez sur **Enregistrer Office**, votre classeur n'est pas reconstr
 
 <br>
 
-Empreinte SHA-256 de `CustomUI.Studio.1.25.0.exe` :
+Empreinte SHA-256 de `CustomUI.Studio.1.25.1.exe` :
 
 ```
-4bb2c01e5cd7d48db1c1542b779519e45e6817be901a0ff4bb7c7f313d028e36
+717f95afecbff9f90f019c81c3c7fdcb5ff94c8dc1f9965f33668d50b71cf63a
 ```
 
 Pour la vérifier, dans PowerShell :
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.25.0.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.25.1.exe -Algorithm SHA256
 ```
 
 </details>
@@ -189,7 +189,7 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 
 ## Informations complémentaires
 
-- **Versions** : la version actuelle est la 1.25.0. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
+- **Versions** : la version actuelle est la 1.25.1. Le détail de chaque version est dans l'[historique des versions](CHANGELOG.md).
 - **Questions, suggestions, bugs** : ouvrez un ticket dans l'onglet [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) de ce dépôt.
 - **Confidentialité** : CustomUI Studio ne collecte et ne transmet aucune donnée, et fonctionne sans connexion à Internet, assistant IA compris : vous copiez la demande dans votre outil d'IA, ou vous l'envoyez à une IA installée sur votre propre ordinateur. Voir la [politique de confidentialité](CONFIDENTIALITE.md).
 - **Composants tiers** : la vérification du XML utilise libxml2 (licence MIT) par l'intermédiaire de xmllint-wasm (licence MIT). Les schémas CustomUI sont ceux de Microsoft Corporation.
