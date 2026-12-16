@@ -2,6 +2,21 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.25.1
+
+The File menu (Backstage) preview now follows Excel's layout more closely. Projects, workbooks, and the generated XML are unchanged.
+
+### Fixes
+
+- **Group box**: no border, as in Excel; its title is plain text and its items are indented below it.
+- **`expand`**: an edit box or a drop-down with `expand="horizontal"` stretches to the edge of the column; a group box or a layout container fills the width of its parent.
+- **`align` on a layout container**: `align="center"` centers its items across the width of the group, as in Excel.
+- **Column width**: `firstColumnMinWidth`, `firstColumnMaxWidth`, `secondColumnMinWidth`, and `secondColumnMaxWidth` (in pixels) are applied; a column never becomes narrower than its content.
+- **Drop-down list**: as wide as its longest item.
+- **Inspector**: help text explains `expand`, `layoutChildren`, `align`, `alignLabel` (no visible effect in Excel 365), and column widths (pixels or percentage).
+
+Checked in real Excel.
+
 ## 1.25.0
 
 Right-click in the preview now also works on the Quick Access Toolbar and the File menu (Backstage). Projects, workbooks, and the generated XML are unchanged.
