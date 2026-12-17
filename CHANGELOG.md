@@ -2,6 +2,20 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.25.2
+
+L'aperçu du menu Fichier (Backstage) et des zones de texte du ruban suit mieux Excel. Les projets, les classeurs et le XML produit ne changent pas.
+
+### Corrections
+
+- **`sizeString`** : la largeur d'une zone de texte suit le texte modèle, mesuré dans la police d'Excel, dans l'aperçu du ruban comme dans celui du Backstage (« WWWW » est plus large que « xxxx »).
+- **Disposition du Backstage** : les libellés des zones de texte et des listes empilées s'alignent en colonne ; une page à une seule colonne respecte `firstColumnMaxWidth` ; un conteneur de disposition sans `layoutChildren` range ses éléments côte à côte, comme dans Excel.
+- **Listes du Backstage** : une liste déroulante ou une zone de liste modifiable se déplie dans l'aperçu pour montrer ses éléments ; un clic en choisit un.
+- **Étiquettes** : leur texte passe à la ligne entre les mots, sauf avec `noWrap="true"`.
+- **Groupes d'avertissement et d'erreur** : bordure fine, couleurs et titre en semi-gras comme dans Excel.
+
+Relevés faits dans Excel réel.
+
 ## 1.25.1
 
 L'aperçu du menu Fichier (Backstage) suit mieux la disposition d'Excel. Les projets, les classeurs et le XML produit ne changent pas.
