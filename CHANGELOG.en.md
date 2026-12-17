@@ -2,6 +2,20 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.25.2
+
+The File menu (Backstage) preview and the ribbon edit boxes now follow Excel more closely. Projects, workbooks, and the generated XML are unchanged.
+
+### Fixes
+
+- **`sizeString`**: an edit box's width follows the sample text, measured in Excel's font, in both the ribbon and the Backstage previews ("WWWW" is wider than "xxxx").
+- **Backstage layout**: the labels of stacked edit boxes and drop-downs line up in a column; a single-column page honors `firstColumnMaxWidth`; a layout container without `layoutChildren` places its items side by side, as in Excel.
+- **Backstage lists**: a drop-down or a combo box opens in the preview to show its items; click one to choose it.
+- **Labels**: their text wraps between words, unless `noWrap="true"`.
+- **Warning and error groups**: thin border, colors, and semibold title as in Excel.
+
+Checked in real Excel.
+
 ## 1.25.1
 
 The File menu (Backstage) preview now follows Excel's layout more closely. Projects, workbooks, and the generated XML are unchanged.
