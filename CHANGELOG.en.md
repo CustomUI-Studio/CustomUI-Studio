@@ -2,6 +2,20 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.25.3
+
+The File menu (Backstage) preview now follows Excel more closely. Projects, workbooks, and the generated XML are unchanged.
+
+### Fixes
+
+- **Check boxes and option buttons**: in the Backstage preview, a click checks or clears a check box and selects an option button, as in the ribbon.
+- **Task group**: a task group followed by other groups fills the height of its column; the following groups move to the bottom, as in Excel.
+- **Column widths**: the first column gives way to the second when it needs the room; a combo box without a sample text has Excel's width.
+- **Titles**: tab title and group titles in semibold; in a group with a main item (`primaryItem`), the title and the top items sit to the right of the large button.
+- **Side-by-side containers**: the containers of a row share its width equally, never narrower than their content.
+
+Checked in real Excel.
+
 ## 1.25.2
 
 The File menu (Backstage) preview and the ribbon edit boxes now follow Excel more closely. Projects, workbooks, and the generated XML are unchanged.
