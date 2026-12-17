@@ -2,6 +2,20 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.25.3
+
+L'aperçu du menu Fichier (Backstage) suit mieux Excel. Les projets, les classeurs et le XML produit ne changent pas.
+
+### Corrections
+
+- **Cases à cocher et boutons radio** : dans l'aperçu du Backstage, un clic coche ou décoche une case et choisit un bouton radio, comme dans le ruban.
+- **Groupe de tâches** : un groupe de tâches suivi d'autres groupes occupe la hauteur de sa colonne ; les groupes suivants descendent en bas, comme dans Excel.
+- **Largeur des colonnes** : la première colonne cède la place à la seconde quand celle-ci en a besoin ; une zone de liste modifiable sans texte modèle a la largeur d'Excel.
+- **Titres** : titre de l'onglet et titres des groupes en semi-gras ; dans un groupe avec élément principal (`primaryItem`), le titre et les éléments du haut sont à droite du grand bouton.
+- **Conteneurs côte à côte** : les conteneurs d'une rangée se partagent sa largeur à parts égales, sans jamais être plus étroits que leur contenu.
+
+Relevés faits dans Excel réel.
+
 ## 1.25.2
 
 L'aperçu du menu Fichier (Backstage) et des zones de texte du ruban suit mieux Excel. Les projets, les classeurs et le XML produit ne changent pas.
