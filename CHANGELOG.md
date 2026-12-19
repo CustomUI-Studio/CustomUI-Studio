@@ -2,6 +2,27 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.26.0
+
+Des boutons radio dans le ruban. Le XML de vos projets existants ne change pas.
+
+### Nouveautés
+
+- **Groupe de boutons radio dans le ruban** : 1 à 3 boutons, un seul choisi à la fois. Le format du ruban n'en prévoit pas : l'application les compose avec des boutons ordinaires, deux images (choisi, non choisi) et le code VBA qui gère le choix. Dans les propriétés : nombre de boutons, libellés, choix de départ et macro appelée quand le choix change. L'aperçu réagit au clic.
+- **Clic droit dans l'aperçu** : « Groupe de boutons radio » est proposé partout où un conteneur est permis.
+
+### Améliorations
+
+- **Bouton bascule avec une image par état** : l'image change avant l'exécution de votre macro, et non plus après. Pour un nouveau bouton, votre code se place dans `<id>_Action`. Une procédure déjà écrite est gardée telle quelle lors de la fusion, avec son comportement d'avant.
+- **Aperçu du menu Fichier (Backstage)** : taille des libellés, espacements, hauteurs et largeurs des champs et des boutons relevés dans Excel.
+
+### Bon à savoir
+
+- Les boutons radio demandent d'importer `RibbonDESIGNER.bas` et `ImagesBascule.bas`. Le choix revient au départ à la réouverture du classeur, sauf si votre macro l'enregistre et le remet avec `ChoisirRadio`.
+- Excel pour Mac n'est pas pris en charge pour les boutons radio.
+
+Vérifié dans Excel réel.
+
 ## 1.25.3
 
 L'aperçu du menu Fichier (Backstage) suit mieux Excel. Les projets, les classeurs et le XML produit ne changent pas.
