@@ -2,6 +2,26 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.26.1
+
+Correctif des boutons radio, et écrans sans marges. Le XML de vos projets existants ne change pas.
+
+### Corrections
+
+- **Projet impossible à rouvrir** : un projet `.cuis` dont le choix de départ était le quatrième bouton radio ou un suivant était refusé à l'ouverture. Il s'ouvre maintenant, même s'il a été enregistré avec la 1.26.0.
+- **Nombre de boutons radio** : plus de limite à trois. Excel range les boutons par colonnes de trois ; l'avertissement qui demandait de n'en garder que trois a disparu. Dans les propriétés, − et + retirent le dernier bouton ou en ajoutent un.
+
+### Améliorations
+
+- **Cercles des boutons radio** : même taille que la case à cocher d'Excel, avec un trait plus fin.
+- **Écrans bord à bord** : plus de marges entre l'espace de travail, l'aperçu et les propriétés, ni autour des autres écrans. L'en-tête des propriétés est aligné sur la barre de l'aperçu.
+
+### Bon à savoir
+
+- Pour obtenir les nouveaux cercles dans un classeur existant, exportez de nouveau `ImagesBascule.bas` et remplacez le module du classeur.
+
+Boutons radio vérifiés dans Excel réel.
+
 ## 1.26.0
 
 Des boutons radio dans le ruban. Le XML de vos projets existants ne change pas.
