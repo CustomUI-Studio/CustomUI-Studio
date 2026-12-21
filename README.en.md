@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.26.1.exe"><b>Download CustomUI Studio 1.26.1</b></a>
+  <a href="https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.28.0.exe"><b>Download CustomUI Studio 1.28.0</b></a>
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
@@ -43,7 +43,7 @@ CustomUI Studio solves the problem at the source. You build the ribbon visually,
 
 ### Build the ribbon
 
-- **All standard controls**: buttons, toggle buttons, radio groups (missing from the format, built by the app), check boxes, edit boxes, drop-downs, combo boxes, galleries, menus, dynamic menus, and split buttons.
+- **All standard controls**: buttons, toggle buttons, radio groups, date pickers, and value steppers (missing from the format, built by the app), check boxes, edit boxes, drop-downs, combo boxes, galleries, menus, dynamic menus, and split buttons.
 - **Only valid elements are offered**: it is impossible to build a ribbon that Excel would reject. The element order enforced by the schema is maintained automatically.
 - **Drag and drop**: reorder tabs, groups, and controls with your mouse in the Ribbon Structure tree.
 - **Duplicate, copy, paste** (Ctrl+D, Ctrl+C, Ctrl+V) any tab, group, or control, even across projects: the copy receives its own unique IDs and VBA procedures.
@@ -136,7 +136,7 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 ### Portable version
 
-1. Download [`CustomUI.Studio.1.26.1.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.26.1.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
+1. Download [`CustomUI.Studio.1.28.0.exe`](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest/download/CustomUI.Studio.1.28.0.exe) from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 2. Double-click the executable. No installation is required.
 
 > [!NOTE]
@@ -148,16 +148,16 @@ When you click **Save Office**, your workbook is never rebuilt from scratch:
 
 <br>
 
-SHA-256 checksum for `CustomUI.Studio.1.26.1.exe`:
+SHA-256 checksum for `CustomUI.Studio.1.28.0.exe`:
 
 ```
-513ad094f5be0b0ac640a1617ee909b2370e0d2b6c33aff9a866348ac70f09a5
+fb48bac93bbcad6714a576e609ac5018a7089193eee75b80cdc21ebe7e6996c0
 ```
 
 To verify it in PowerShell:
 
 ```powershell
-Get-FileHash .\CustomUI.Studio.1.26.1.exe -Algorithm SHA256
+Get-FileHash .\CustomUI.Studio.1.28.0.exe -Algorithm SHA256
 ```
 
 </details>
@@ -189,7 +189,7 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 
 ## Additional information
 
-- **Releases**: the current version is 1.26.1. Full release notes are available in the [changelog](CHANGELOG.md).
+- **Releases**: the current version is 1.28.0. Full release notes are available in the [changelog](CHANGELOG.md).
 - **Questions, suggestions, bugs**: open a ticket in the [Issues](https://github.com/CustomUI-Studio/CustomUI-Studio/issues) tab of this repository.
 - **Privacy**: CustomUI Studio collects and transmits no data and works completely offline, including the AI Assistant: you copy the prompt into your own AI tool, or send it to an AI installed on your own computer. See the [privacy policy](CONFIDENTIALITE.md).
 - **Third-party components**: XML validation uses libxml2 (MIT license) via xmllint-wasm (MIT license). CustomUI schemas are copyright Microsoft Corporation.
