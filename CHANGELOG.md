@@ -2,6 +2,47 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.28.0
+
+Un réglage de valeur dans le ruban. Le XML de vos projets existants ne change pas.
+
+### Nouveautés
+
+- **Réglage de valeur dans le ruban** : une étiquette, un bouton « − », un champ et un bouton « + » pour régler un nombre par clics ou au clavier. Le format du ruban n'en prévoit pas : l'application le compose avec des contrôles ordinaires et le code VBA nécessaire. Dans les propriétés : minimum, maximum, pas, valeur de départ, unité affichée (%, px, km/h…), infobulles des boutons et macro appelée quand la valeur change.
+- **Saisie contrôlée** : virgule ou point acceptés ; une valeur hors limites est ramenée à la limite, une saisie illisible rend l'ancienne valeur. Les boutons se grisent aux limites.
+- **Cellule liée** : la valeur peut être lue et écrite dans une cellule du classeur. Sans cellule liée, elle est perdue à la fermeture du classeur.
+- **Aperçu** : les boutons et la saisie fonctionnent comme dans Excel.
+
+### Bon à savoir
+
+- Un projet `.cuis` ou un composant `.cuic` qui contient un réglage de valeur ne s'ouvre pas avec une version antérieure à la 1.28.0. Les autres fichiers gardent leur format.
+- Pour un grand écart, tapez la valeur : un bouton maintenu enfoncé n'avance que d'un pas.
+
+Réglage de valeur vérifié dans Excel réel (Microsoft 365).
+
+## 1.27.0
+
+Un sélecteur de date dans le ruban. Le XML de vos projets existants ne change pas.
+
+### Nouveautés
+
+- **Sélecteur de date dans le ruban** : un champ à saisir, un calendrier à déplier, et deux flèches pour changer de mois. Le format du ruban n'en prévoit pas : l'application le compose avec des contrôles ordinaires et le code VBA nécessaire. Dans les propriétés : date de départ, format (JJ/MM/AAAA, MM/JJ/AAAA ou AAAA-MM-JJ), premier jour de la semaine, dates permises, boutons « Aujourd'hui » et « Effacer la date », et macro appelée quand la date change.
+- **Cellule liée** : la date peut être lue et écrite dans une cellule du classeur, avec une vraie date Excel. Sans cellule liée, elle est perdue à la fermeture du classeur.
+- **Aperçu** : le calendrier, les flèches et la saisie fonctionnent comme dans Excel.
+
+### Corrections
+
+- **Lecture du code VBA d'un classeur** : l'éditeur VBA change parfois les majuscules des noms. L'application y voyait à tort une modification de votre part, et ne mettait plus ces procédures à jour.
+- **Boutons radio** : après l'ajout d'un bouton, la relecture du code VBA du classeur pouvait garder l'ancien code ; le nouveau bouton restait sans effet.
+- **Composant `.cuic`** avec boutons radio ou propriétés pilotées par VBA : il pouvait être refusé à l'insertion. S'il a été enregistré avec une version antérieure, enregistrez-le de nouveau.
+
+### Bon à savoir
+
+- Un projet `.cuis` ou un composant `.cuic` qui contient un sélecteur de date ne s'ouvre pas avec une version antérieure à la 1.27.0. Les autres fichiers gardent leur format.
+- Les noms des mois et des jours suivent la langue de Windows.
+
+Sélecteur de date vérifié dans Excel réel (Microsoft 365).
+
 ## 1.26.1
 
 Correctif des boutons radio, et écrans sans marges. Le XML de vos projets existants ne change pas.
