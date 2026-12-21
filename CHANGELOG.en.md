@@ -2,6 +2,47 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.28.0
+
+A value stepper in the ribbon. The XML of your existing projects is unchanged.
+
+### New
+
+- **Value stepper in the ribbon**: a label, a "−" button, a field, and a "+" button to set a number by clicking or typing. The ribbon format has no such control: the app builds it from ordinary controls and the VBA code it needs. In the properties: minimum, maximum, step, starting value, displayed unit (%, px, km/h…), button tooltips, and the macro called when the value changes.
+- **Checked input**: comma or period accepted; a value out of range is brought back to the limit, and unreadable input restores the previous value. The buttons are grayed out at the limits.
+- **Linked cell**: the value can be read from and written to a workbook cell. Without a linked cell, it is lost when the workbook closes.
+- **Preview**: the buttons and the field work as they do in Excel.
+
+### Good to know
+
+- A `.cuis` project or `.cuic` component that contains a value stepper does not open in versions earlier than 1.28.0. Other files keep their format.
+- For a large change, type the value: holding a button down moves only one step.
+
+Value stepper checked in real Excel (Microsoft 365).
+
+## 1.27.0
+
+A date picker in the ribbon. The XML of your existing projects is unchanged.
+
+### New
+
+- **Date picker in the ribbon**: a field to type in, a drop-down calendar, and two arrows to change the month. The ribbon format has no such control: the app builds it from ordinary controls and the VBA code it needs. In the properties: starting date, format (DD/MM/YYYY, MM/DD/YYYY, or YYYY-MM-DD), first day of the week, allowed dates, "Today" and "Clear date" buttons, and the macro called when the date changes.
+- **Linked cell**: the date can be read from and written to a workbook cell, as a real Excel date. Without a linked cell, it is lost when the workbook closes.
+- **Preview**: the calendar, the arrows, and typing work as they do in Excel.
+
+### Fixes
+
+- **Reading a workbook's VBA code**: the VBA editor sometimes changes the capitalization of names. The app wrongly took this for an edit of yours and stopped updating those procedures.
+- **Radio buttons**: after adding a button, reading the workbook's VBA code again could keep the old code, leaving the new button with no effect.
+- **`.cuic` component** with radio buttons or properties driven by VBA: it could be refused when inserted. If it was saved with an earlier version, save it again.
+
+### Good to know
+
+- A `.cuis` project or `.cuic` component that contains a date picker does not open in versions earlier than 1.27.0. Other files keep their format.
+- Month and day names follow the Windows language.
+
+Date picker checked in real Excel (Microsoft 365).
+
 ## 1.26.1
 
 Radio button fix, and screens without margins. The XML of your existing projects is unchanged.
