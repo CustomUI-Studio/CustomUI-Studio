@@ -175,7 +175,7 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 
 ## Good to know
 
-- Editing the ribbon of a digitally signed workbook invalidates its signature: you will need to re-sign it afterward.
+- Modifying the ribbon of a digitally signed workbook using CustomUI Studio does not invalidate its signature.
 - A workbook downloaded from the internet may be blocked by Windows (red security banner). Right-click the file, open **Properties**, and check **Unblock**.
 - Validation checks the ribbon XML only. Your VBA macros and custom command IDs are not verified: always test your ribbon in Excel.
 - Drag-and-drop reordering works inside the Ribbon Structure tree, not from the control palette or inside the live preview.
