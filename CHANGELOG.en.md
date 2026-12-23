@@ -2,6 +2,27 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.28.1
+
+Ribbon image fix. The XML of your existing projects is unchanged.
+
+### Fixes
+
+- **SVG and WebP images**: the preview displayed them, but Excel refuses them in a ribbon and left the buttons without an image. They are now converted to transparent 128 × 128 PNG files on import; your original files are not modified.
+- **Existing projects and workbooks**: controls whose image Excel will not display are reported under "Problems". The "Convert to PNG" button fixes them all; the conversion can be undone in the image library.
+- **Saving**: if SVG or WebP images remain in the project, a warning names them.
+
+### Improvements
+
+- Image import now also offers BMP, which Excel displays.
+
+### Good to know
+
+- To fix an existing workbook: open it, click "Convert to PNG", then save it.
+- For a large logo in the Backstage, import a PNG directly at the size you want.
+
+Images checked in real Excel (Microsoft 365).
+
 ## 1.28.0
 
 A value stepper in the ribbon. The XML of your existing projects is unchanged.
