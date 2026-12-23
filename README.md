@@ -175,7 +175,7 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 
 ## Bon à savoir
 
-- Modifier le ruban d'un classeur signé numériquement invalide sa signature : il faut le signer à nouveau.
+- La modification du ruban d'un classeur signé numériquement à l'aide de CustomUI Studio n'invalide pas sa signature.
 - Un classeur téléchargé sur Internet peut être bloqué par Windows (bannière rouge). Clic droit sur le fichier, **Propriétés**, cochez **Débloquer**.
 - La vérification porte sur le XML du ruban. Vos macros et les identifiants de commandes ne sont pas contrôlés : testez toujours le ruban dans Excel.
 - Le glisser-déposer se fait dans la Structure du ruban, pas depuis la palette ni dans l'aperçu.
