@@ -2,6 +2,27 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.28.1
+
+Correctif des images du ruban. Le XML de vos projets existants ne change pas.
+
+### Corrections
+
+- **Images SVG et WebP** : l'aperçu les affichait, mais Excel les refuse dans un ruban et laissait les boutons sans image. À l'import, elles sont maintenant converties en PNG transparent de 128 × 128 ; vos fichiers d'origine ne sont pas modifiés.
+- **Projets et classeurs existants** : les contrôles dont Excel n'affichera pas l'image sont signalés dans « Problèmes ». Le bouton « Convertir en PNG » les corrige tous ; la conversion s'annule dans la bibliothèque d'images.
+- **Enregistrement** : si des images SVG ou WebP restent dans le projet, un avertissement les nomme.
+
+### Améliorations
+
+- L'import d'images propose aussi le BMP, qu'Excel affiche.
+
+### Bon à savoir
+
+- Pour corriger un classeur existant : ouvrez-le, cliquez sur « Convertir en PNG », puis enregistrez-le.
+- Pour un grand logo dans le Backstage, importez directement un PNG à la taille voulue.
+
+Images vérifiées dans Excel réel (Microsoft 365).
+
 ## 1.28.0
 
 Un réglage de valeur dans le ruban. Le XML de vos projets existants ne change pas.
