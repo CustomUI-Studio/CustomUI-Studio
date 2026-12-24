@@ -2,6 +2,25 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.28.2
+
+Fix for toggle buttons with images. The XML of your existing projects is unchanged.
+
+### Fixes
+
+- **Toggle button image**: in some cases it only changed after the macro had run. It now changes before, including when several toggle buttons share the same procedure; your macro then receives the ID of the clicked button (`idBouton`).
+- **VBA code read, then exported**: a sample procedure you never edited is replaced with the corrected version, and the report says so. A procedure that contains your code is kept as is; a warning explains how to get the image to change before the macro.
+
+### Improvements
+
+- The "VBA callbacks" screen no longer shows the general message about macro security, which Excel already provides.
+
+### Good to know
+
+- To fix an existing workbook: open it, read its code in "VBA callbacks", export `RibbonDESIGNER.bas`, then replace the module in Excel.
+
+Checked in real Excel (Microsoft 365).
+
 ## 1.28.1
 
 Ribbon image fix. The XML of your existing projects is unchanged.
