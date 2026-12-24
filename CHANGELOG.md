@@ -2,6 +2,25 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.28.2
+
+Correctif des boutons bascule à images. Le XML de vos projets existants ne change pas.
+
+### Corrections
+
+- **Image du bouton bascule** : dans certains cas, elle ne changeait qu'après l'exécution de la macro. Elle change maintenant avant, y compris quand plusieurs boutons bascule partagent la même procédure ; votre macro reçoit alors l'identifiant du bouton cliqué (`idBouton`).
+- **Code VBA relu puis exporté** : une procédure d'exemple que vous n'avez jamais modifiée est remplacée par la version corrigée, et le rapport l'indique. Une procédure qui contient votre code est gardée telle quelle ; un avertissement explique comment obtenir l'image avant la macro.
+
+### Améliorations
+
+- L'écran « Callbacks VBA » n'affiche plus le message général sur la sécurité des macros, déjà donné par Excel.
+
+### Bon à savoir
+
+- Pour corriger un classeur existant : ouvrez-le, lisez son code dans « Callbacks VBA », exportez `RibbonDESIGNER.bas`, puis remplacez le module dans Excel.
+
+Vérifié dans Excel réel (Microsoft 365).
+
 ## 1.28.1
 
 Correctif des images du ruban. Le XML de vos projets existants ne change pas.
