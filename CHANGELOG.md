@@ -2,6 +2,31 @@
 
 La dernière version se télécharge sur la page [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest).
 
+## 1.29.0
+
+Des boutons bascule sans encadré et des noms anglais complétés. Le XML de vos projets existants ne change pas.
+
+### Nouveautés
+
+- **Bouton bascule sans encadré** : Excel garde un bouton bascule encadré tant qu'il est enfoncé. Pour un bouton à deux images, une case dans ses propriétés, « Encadrer le bouton quand il est enfoncé », permet de retirer cet encadré : seule l'image change. La case est cochée par défaut, et l'aperçu montre le résultat.
+
+### Améliorations
+
+- **Interface en anglais** : les commandes d'Excel des menus clic droit ont un nom anglais, et la commande « Annuler » s'affiche « Undo ».
+
+### Corrections
+
+- **Changement de langue** : les onglets d'Excel de l'aperçu suivent la nouvelle langue sans relancer l'application.
+
+### Bon à savoir
+
+- Sans encadré, le bouton est écrit comme un bouton simple et le code VBA mémorise son état. Réimportez `RibbonDESIGNER.bas` et `ImagesBascule.bas` dans le classeur. Votre code est gardé ; un message signale ce qui est à déplacer.
+- Les boutons bascule qui partagent la même macro changent ensemble.
+- Excel affiche toujours un cadre au survol et pendant le clic. Un lecteur d'écran n'annonce plus l'état du bouton.
+- Un projet `.cuis` ou un composant `.cuic` qui utilise cette option ne s'ouvre pas avec une version antérieure à la 1.29.0. Les autres fichiers gardent leur format.
+
+Bouton bascule sans encadré vérifié dans Excel réel (Microsoft 365).
+
 ## 1.28.2
 
 Correctif des boutons bascule à images. Le XML de vos projets existants ne change pas.
