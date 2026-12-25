@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/bannière-001.png" alt="CustomUI Studio — Vos rubans Excel, composés à la souris" width="100%">
+  <img src="docs/Banniere.en-fr.svg" alt="CustomUI Studio — Vos rubans Excel, composés à la souris" width="100%">
 </p>
 
 <h1 align="center">CustomUI Studio</h1>
