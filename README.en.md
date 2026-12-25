@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/bannière-002.png" alt="CustomUI Studio — Your Excel ribbons, built with a mouse" width="100%">
+  <img src="docs/Banniere.en.svg" alt="CustomUI Studio — Your Excel ribbons, built with a mouse" width="100%">
 </p>
 
 <h1 align="center">CustomUI Studio</h1>
