@@ -2,6 +2,31 @@
 
 The latest version can be downloaded from the [Releases](https://github.com/CustomUI-Studio/CustomUI-Studio/releases/latest) page.
 
+## 1.29.0
+
+Toggle buttons without an outline, and more English names. The XML of your existing projects is unchanged.
+
+### New
+
+- **Toggle button without an outline**: Excel keeps a toggle button outlined while it is pressed. For a button with two images, a check box in its properties, "Outline the button when it is pressed", lets you remove this outline: only the image changes. The box is checked by default, and the preview shows the result.
+
+### Improvements
+
+- **English interface**: Excel commands in right-click menus now have English names, and the "Annuler" command is shown as "Undo" instead of "Cancel".
+
+### Fixes
+
+- **Changing the language**: the Excel tabs in the preview follow the new language without restarting the app.
+
+### Good to know
+
+- Without an outline, the button is written as a simple button and the VBA code remembers its state. Import `RibbonDESIGNER.bas` and `ImagesBascule.bas` into the workbook again. Your code is kept; a message points out anything to move.
+- Toggle buttons that share the same macro change together.
+- Excel still shows a frame on hover and while the button is clicked. A screen reader no longer announces the button's state.
+- A `.cuis` project or `.cuic` component that uses this option does not open in versions earlier than 1.29.0. Other files keep their format.
+
+Toggle button without an outline checked in real Excel (Microsoft 365).
+
 ## 1.28.2
 
 Fix for toggle buttons with images. The XML of your existing projects is unchanged.
