@@ -39,6 +39,255 @@ CustomUI Studio règle le problème à la source. Vous construisez le ruban visu
 | :--- | :--- | :--- |
 | Ouvrez votre classeur `.xlsx`, `.xlsm` ou votre complément `.xlam`, ou partez d'un ruban vide ou d'un modèle. | Ajoutez onglets, groupes et contrôles, choisissez leurs icônes, réglez leurs propriétés. L'aperçu se met à jour en direct. | Le ruban est écrit dans le classeur, et le module VBA qui l'accompagne est prêt à importer. |
 
+## Tutoriels
+
+27 tutoriels animés, de la création dans l'éditeur au résultat dans Excel. Dépliez un thème, puis le tutoriel de votre choix.
+
+<details>
+<summary><b>Prendre en main</b> (3 tutoriels)</summary>
+
+<blockquote>
+
+<details>
+<summary>Un ruban complet à partir d'un modèle — 15 secondes</summary>
+
+![Tutoriel animé : un ruban complet à partir d'un modèle](docs/tuto-modeles.svg)
+
+</details>
+
+<details>
+<summary>Un onglet avec l'Assistant IA — 30 secondes</summary>
+
+![Tutoriel animé : un onglet avec l'Assistant IA](docs/tuto-assistant-ia.svg)
+
+</details>
+
+<details>
+<summary>Un groupe de boutons — 30 secondes</summary>
+
+![Tutoriel animé : un groupe de boutons](docs/tuto-groupe-de-boutons.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Boutons et menus</b> (6 tutoriels)</summary>
+
+<blockquote>
+
+<details>
+<summary>Un bouton bascule à deux images — 30 secondes</summary>
+
+![Tutoriel animé : un bouton bascule à deux images](docs/tuto-bouton-bascule.svg)
+
+</details>
+
+<details>
+<summary>Un bouton fractionné — 30 secondes</summary>
+
+![Tutoriel animé : un bouton fractionné](docs/tuto-bouton-fractionne.svg)
+
+</details>
+
+<details>
+<summary>Un groupe de boutons radio — 20 secondes</summary>
+
+![Tutoriel animé : un groupe de boutons radio](docs/tuto-boutons-radio.svg)
+
+</details>
+
+<details>
+<summary>Un menu — 25 secondes</summary>
+
+![Tutoriel animé : un menu](docs/tuto-menu.svg)
+
+</details>
+
+<details>
+<summary>Un menu dynamique — 10 secondes</summary>
+
+![Tutoriel animé : un menu dynamique](docs/tuto-menu-dynamique.svg)
+
+</details>
+
+<details>
+<summary>Un lanceur de dialogue — 10 secondes</summary>
+
+![Tutoriel animé : un lanceur de dialogue](docs/tuto-lanceur-de-dialogue.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Listes, saisie et mise en page</b> (9 tutoriels)</summary>
+
+<blockquote>
+
+<details>
+<summary>Une liste déroulante — 25 secondes</summary>
+
+![Tutoriel animé : une liste déroulante](docs/tuto-liste-deroulante.svg)
+
+</details>
+
+<details>
+<summary>Une ComboBox — 25 secondes</summary>
+
+![Tutoriel animé : une ComboBox](docs/tuto-combobox.svg)
+
+</details>
+
+<details>
+<summary>Une galerie d'images en trois colonnes — 60 secondes</summary>
+
+![Tutoriel animé : une galerie d'images en trois colonnes](docs/tuto-galerie.svg)
+
+</details>
+
+<details>
+<summary>Une zone de texte — 15 secondes</summary>
+
+![Tutoriel animé : une zone de texte](docs/tuto-zone-de-texte.svg)
+
+</details>
+
+<details>
+<summary>Une case à cocher — 12 secondes</summary>
+
+![Tutoriel animé : une case à cocher](docs/tuto-case-a-cocher.svg)
+
+</details>
+
+<details>
+<summary>Un sélecteur de date — 20 secondes</summary>
+
+![Tutoriel animé : un sélecteur de date](docs/tuto-selecteur-date.svg)
+
+</details>
+
+<details>
+<summary>Un réglage de valeur — 25 secondes</summary>
+
+![Tutoriel animé : un réglage de valeur](docs/tuto-reglage-valeur.svg)
+
+</details>
+
+<details>
+<summary>Un libellé — 15 secondes</summary>
+
+![Tutoriel animé : un libellé](docs/tuto-libelle.svg)
+
+</details>
+
+<details>
+<summary>Un conteneur horizontal — 20 secondes</summary>
+
+![Tutoriel animé : un conteneur horizontal](docs/tuto-conteneur-horizontal.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Images et commandes d'Excel</b> (3 tutoriels)</summary>
+
+<blockquote>
+
+<details>
+<summary>Vos images sur vos boutons — 30 secondes</summary>
+
+![Tutoriel animé : vos images sur vos boutons](docs/tuto-bibliotheque-images.svg)
+
+</details>
+
+<details>
+<summary>Les icônes d'Office sur vos boutons — 30 secondes</summary>
+
+![Tutoriel animé : les icônes d'Office sur vos boutons](docs/tuto-bibliotheque-imagemso.svg)
+
+</details>
+
+<details>
+<summary>Les commandes d'Excel dans votre ruban — 25 secondes</summary>
+
+![Tutoriel animé : les commandes d'Excel dans votre ruban](docs/tuto-catalogue-idmso.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Autres zones d'Excel</b> (4 tutoriels)</summary>
+
+<blockquote>
+
+<details>
+<summary>La barre d'accès rapide — 20 secondes</summary>
+
+![Tutoriel animé : la barre d'accès rapide](docs/tuto-barre-acces-rapide.svg)
+
+</details>
+
+<details>
+<summary>Votre commande dans le clic droit d'Excel — 30 secondes</summary>
+
+![Tutoriel animé : votre commande dans le clic droit d'Excel](docs/tuto-menus-contextuels.svg)
+
+</details>
+
+<details>
+<summary>Un onglet contextuel — 25 secondes</summary>
+
+![Tutoriel animé : un onglet contextuel](docs/tuto-onglets-contextuels.svg)
+
+</details>
+
+<details>
+<summary>Une page du menu Fichier (Backstage) — 35 secondes</summary>
+
+![Tutoriel animé : une page du menu Fichier (Backstage)](docs/tuto-backstage.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>XML et VBA</b> (2 tutoriels)</summary>
+
+<blockquote>
+
+<details>
+<summary>Créer un bouton en écrivant le XML — 35 secondes</summary>
+
+![Tutoriel animé : créer un bouton en écrivant le XML](docs/tuto-editeur-xml.svg)
+
+</details>
+
+<details>
+<summary>Relier un bouton à votre macro — 25 secondes</summary>
+
+![Tutoriel animé : relier un bouton à votre macro](docs/tuto-callbacks-vba.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+La durée indiquée est celle de la création dans l'éditeur. L'enregistrement dans le classeur et l'import du module VBA dans Excel viennent en plus.
+
 ## Fonctionnalités
 
 ### Construire le ruban
