@@ -1,0 +1,446 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 718" role="img" aria-labelledby="t d">
+<title id="t">CustomUI Studio — Démonstration : un ruban Excel composé à la souris</title><desc id="d">Animation : ajout d’un groupe, d’un bouton et d’un menu, réglage du nom, de l’image et de la taille, contrôle du ruban, puis résultat dans Excel.</desc>
+<style>
+text{font-family:Aptos,'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;white-space:pre}
+.b{font-weight:700}
+.v0{opacity:0}
+.v1{opacity:0}
+.v2{opacity:0}
+.v3{opacity:0}
+.v4{opacity:0}
+.v5{opacity:0}
+.v6{opacity:0}
+.v7{opacity:0}
+.v8{opacity:0}
+.v9{opacity:1}
+.v10{opacity:0}
+.v11{opacity:0}
+.v12{opacity:0}
+.v13{opacity:0}
+.v14{opacity:0}
+.v15{opacity:0}
+.v16{opacity:0}
+.v17{opacity:1}
+.v18{opacity:0}
+.v19{opacity:0}
+.v20{opacity:0}
+.v21{opacity:0}
+.v22{opacity:0}
+.v23{opacity:0}
+.v24{opacity:0}
+.v25{opacity:0}
+.v26{opacity:1}
+.v27{opacity:0}
+.v28{opacity:0}
+.v29{opacity:0}
+.v30{opacity:0}
+.v31{opacity:0}
+.v32{opacity:0}
+.v33{opacity:1}
+.v34{opacity:0}
+.v35{opacity:0}
+.v36{opacity:0}
+.v37{opacity:0}
+.v38{opacity:0}
+.v39{opacity:0}
+.v40{opacity:0}
+.v41{opacity:0}
+.v42{opacity:0}
+.v43{opacity:0}
+.v44{opacity:1}
+.v45{opacity:0}
+.v46{opacity:0}
+.v47{opacity:0}
+.v48{opacity:1}
+.v49{opacity:1}
+.v50{opacity:1}
+.v51{opacity:1}
+.v52{opacity:0}
+.m53{transform:translate(0px,93px)}
+.m54{transform:translate(0px,0px)}
+.m55{transform:translate(214px,0px)}
+.m56{transform:translate(106px,0px)}
+.m57{transform:translate(53px,0px)}
+.v58{opacity:0}
+.v59{opacity:0}
+.v60{opacity:1}
+.v61{opacity:0}
+.v62{opacity:0}
+.v63{opacity:0}
+.v64{opacity:0}
+.v65{opacity:1}
+.v66{opacity:0}
+.v67{opacity:0}
+.v68{opacity:0}
+.v69{opacity:0}
+.v70{opacity:1}
+.v71{opacity:0}
+.v72{opacity:0}
+.v73{opacity:0}
+.v74{opacity:1}
+.v75{opacity:1}
+.v76{opacity:0}
+.m77{transform:translate(0px,0px)}
+.v78{opacity:0}
+.v79{opacity:0}
+.v80{opacity:0}
+.v81{opacity:0}
+.v82{opacity:0}
+.mouse{transform:translate(1038px,352px) scale(1)}
+.r83{opacity:0}
+.r84{opacity:0}
+.r85{opacity:0}
+.r86{opacity:0}
+.r87{opacity:0}
+.r88{opacity:0}
+.r89{opacity:0}
+.r90{opacity:0}
+.r91{opacity:0}
+.r92{opacity:0}
+.r93{opacity:0}
+.r94{opacity:0}
+.v95{opacity:0}
+.v96{opacity:0}
+.v97{opacity:0}
+.v98{opacity:0}
+.v99{opacity:1}
+.v100{opacity:0}
+.v101{opacity:0}
+.v102{opacity:0}
+.v103{opacity:1}
+.v104{opacity:1}
+.v105{opacity:1}
+.v106{opacity:1}
+.v107{opacity:1}
+.v108{opacity:0}
+.v109{opacity:0}
+.v110{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+@keyframes v0{0%{opacity:0}7.143%{opacity:0}7.161%{opacity:1}12.321%{opacity:1}12.339%{opacity:0}100%{opacity:0}}.v0{animation:v0 28s linear infinite}
+@keyframes v1{0%{opacity:0}12.321%{opacity:0}12.339%{opacity:1}12.619%{opacity:1}12.637%{opacity:0}100%{opacity:0}}.v1{animation:v1 28s linear infinite}
+@keyframes v2{0%{opacity:0}12.619%{opacity:0}12.637%{opacity:1}12.917%{opacity:1}12.935%{opacity:0}100%{opacity:0}}.v2{animation:v2 28s linear infinite}
+@keyframes v3{0%{opacity:0}12.917%{opacity:0}12.935%{opacity:1}13.214%{opacity:1}13.232%{opacity:0}100%{opacity:0}}.v3{animation:v3 28s linear infinite}
+@keyframes v4{0%{opacity:0}13.214%{opacity:0}13.232%{opacity:1}13.512%{opacity:1}13.53%{opacity:0}100%{opacity:0}}.v4{animation:v4 28s linear infinite}
+@keyframes v5{0%{opacity:0}13.512%{opacity:0}13.53%{opacity:1}13.81%{opacity:1}13.827%{opacity:0}100%{opacity:0}}.v5{animation:v5 28s linear infinite}
+@keyframes v6{0%{opacity:0}13.81%{opacity:0}13.827%{opacity:1}14.107%{opacity:1}14.125%{opacity:0}100%{opacity:0}}.v6{animation:v6 28s linear infinite}
+@keyframes v7{0%{opacity:0}14.107%{opacity:0}14.125%{opacity:1}14.405%{opacity:1}14.423%{opacity:0}100%{opacity:0}}.v7{animation:v7 28s linear infinite}
+@keyframes v8{0%{opacity:0}14.405%{opacity:0}14.423%{opacity:1}14.702%{opacity:1}14.72%{opacity:0}100%{opacity:0}}.v8{animation:v8 28s linear infinite}
+@keyframes v9{0%{opacity:0}14.702%{opacity:0}14.72%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v9{animation:v9 28s linear infinite}
+@keyframes v10{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}29.107%{opacity:1}29.125%{opacity:0}100%{opacity:0}}.v10{animation:v10 28s linear infinite}
+@keyframes v11{0%{opacity:0}29.107%{opacity:0}29.125%{opacity:1}29.439%{opacity:1}29.457%{opacity:0}100%{opacity:0}}.v11{animation:v11 28s linear infinite}
+@keyframes v12{0%{opacity:0}29.439%{opacity:0}29.457%{opacity:1}29.77%{opacity:1}29.788%{opacity:0}100%{opacity:0}}.v12{animation:v12 28s linear infinite}
+@keyframes v13{0%{opacity:0}29.77%{opacity:0}29.788%{opacity:1}30.102%{opacity:1}30.12%{opacity:0}100%{opacity:0}}.v13{animation:v13 28s linear infinite}
+@keyframes v14{0%{opacity:0}30.102%{opacity:0}30.12%{opacity:1}30.434%{opacity:1}30.452%{opacity:0}100%{opacity:0}}.v14{animation:v14 28s linear infinite}
+@keyframes v15{0%{opacity:0}30.434%{opacity:0}30.452%{opacity:1}30.765%{opacity:1}30.783%{opacity:0}100%{opacity:0}}.v15{animation:v15 28s linear infinite}
+@keyframes v16{0%{opacity:0}30.765%{opacity:0}30.783%{opacity:1}31.097%{opacity:1}31.115%{opacity:0}100%{opacity:0}}.v16{animation:v16 28s linear infinite}
+@keyframes v17{0%{opacity:0}31.097%{opacity:0}31.115%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v17{animation:v17 28s linear infinite}
+@keyframes v18{0%{opacity:0}50.357%{opacity:0}50.375%{opacity:1}55.179%{opacity:1}55.196%{opacity:0}100%{opacity:0}}.v18{animation:v18 28s linear infinite}
+@keyframes v19{0%{opacity:0}55.179%{opacity:0}55.196%{opacity:1}55.469%{opacity:1}55.487%{opacity:0}100%{opacity:0}}.v19{animation:v19 28s linear infinite}
+@keyframes v20{0%{opacity:0}55.469%{opacity:0}55.487%{opacity:1}55.759%{opacity:1}55.777%{opacity:0}100%{opacity:0}}.v20{animation:v20 28s linear infinite}
+@keyframes v21{0%{opacity:0}55.759%{opacity:0}55.777%{opacity:1}56.049%{opacity:1}56.067%{opacity:0}100%{opacity:0}}.v21{animation:v21 28s linear infinite}
+@keyframes v22{0%{opacity:0}56.049%{opacity:0}56.067%{opacity:1}56.339%{opacity:1}56.357%{opacity:0}100%{opacity:0}}.v22{animation:v22 28s linear infinite}
+@keyframes v23{0%{opacity:0}56.339%{opacity:0}56.357%{opacity:1}56.629%{opacity:1}56.647%{opacity:0}100%{opacity:0}}.v23{animation:v23 28s linear infinite}
+@keyframes v24{0%{opacity:0}56.629%{opacity:0}56.647%{opacity:1}56.92%{opacity:1}56.938%{opacity:0}100%{opacity:0}}.v24{animation:v24 28s linear infinite}
+@keyframes v25{0%{opacity:0}56.92%{opacity:0}56.938%{opacity:1}57.21%{opacity:1}57.228%{opacity:0}100%{opacity:0}}.v25{animation:v25 28s linear infinite}
+@keyframes v26{0%{opacity:0}57.21%{opacity:0}57.228%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v26{animation:v26 28s linear infinite}
+@keyframes v27{0%{opacity:0}35.357%{opacity:0}35.375%{opacity:1}35.663%{opacity:1}35.681%{opacity:0}100%{opacity:0}}.v27{animation:v27 28s linear infinite}
+@keyframes v28{0%{opacity:0}35.663%{opacity:0}35.681%{opacity:1}35.969%{opacity:1}35.987%{opacity:0}100%{opacity:0}}.v28{animation:v28 28s linear infinite}
+@keyframes v29{0%{opacity:0}35.969%{opacity:0}35.987%{opacity:1}36.276%{opacity:1}36.293%{opacity:0}100%{opacity:0}}.v29{animation:v29 28s linear infinite}
+@keyframes v30{0%{opacity:0}36.276%{opacity:0}36.293%{opacity:1}36.582%{opacity:1}36.599%{opacity:0}100%{opacity:0}}.v30{animation:v30 28s linear infinite}
+@keyframes v31{0%{opacity:0}36.582%{opacity:0}36.599%{opacity:1}36.888%{opacity:1}36.906%{opacity:0}100%{opacity:0}}.v31{animation:v31 28s linear infinite}
+@keyframes v32{0%{opacity:0}36.888%{opacity:0}36.906%{opacity:1}37.194%{opacity:1}37.212%{opacity:0}100%{opacity:0}}.v32{animation:v32 28s linear infinite}
+@keyframes v33{0%{opacity:0}37.194%{opacity:0}37.212%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v33{animation:v33 28s linear infinite}
+@keyframes v34{0%{opacity:0}61.071%{opacity:0}61.089%{opacity:1}61.299%{opacity:1}61.317%{opacity:0}100%{opacity:0}}.v34{animation:v34 28s linear infinite}
+@keyframes v35{0%{opacity:0}61.299%{opacity:0}61.317%{opacity:1}61.526%{opacity:1}61.544%{opacity:0}100%{opacity:0}}.v35{animation:v35 28s linear infinite}
+@keyframes v36{0%{opacity:0}61.526%{opacity:0}61.544%{opacity:1}61.753%{opacity:1}61.771%{opacity:0}100%{opacity:0}}.v36{animation:v36 28s linear infinite}
+@keyframes v37{0%{opacity:0}61.753%{opacity:0}61.771%{opacity:1}61.981%{opacity:1}61.998%{opacity:0}100%{opacity:0}}.v37{animation:v37 28s linear infinite}
+@keyframes v38{0%{opacity:0}61.981%{opacity:0}61.998%{opacity:1}62.208%{opacity:1}62.226%{opacity:0}100%{opacity:0}}.v38{animation:v38 28s linear infinite}
+@keyframes v39{0%{opacity:0}62.208%{opacity:0}62.226%{opacity:1}62.435%{opacity:1}62.453%{opacity:0}100%{opacity:0}}.v39{animation:v39 28s linear infinite}
+@keyframes v40{0%{opacity:0}62.435%{opacity:0}62.453%{opacity:1}62.662%{opacity:1}62.68%{opacity:0}100%{opacity:0}}.v40{animation:v40 28s linear infinite}
+@keyframes v41{0%{opacity:0}62.662%{opacity:0}62.68%{opacity:1}62.89%{opacity:1}62.907%{opacity:0}100%{opacity:0}}.v41{animation:v41 28s linear infinite}
+@keyframes v42{0%{opacity:0}62.89%{opacity:0}62.907%{opacity:1}63.117%{opacity:1}63.135%{opacity:0}100%{opacity:0}}.v42{animation:v42 28s linear infinite}
+@keyframes v43{0%{opacity:0}63.117%{opacity:0}63.135%{opacity:1}63.344%{opacity:1}63.362%{opacity:0}100%{opacity:0}}.v43{animation:v43 28s linear infinite}
+@keyframes v44{0%{opacity:0}63.344%{opacity:0}63.362%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v44{animation:v44 28s linear infinite}
+@keyframes v45{0%{opacity:1}7.143%{opacity:1}7.161%{opacity:0}97.5%{opacity:0}97.518%{opacity:1}100%{opacity:1}}.v45{animation:v45 28s linear infinite}
+@keyframes v46{0%{opacity:0}7.143%{opacity:0}7.161%{opacity:1}23.571%{opacity:1}23.589%{opacity:0}46.429%{opacity:0}46.446%{opacity:1}50.357%{opacity:1}50.375%{opacity:0}100%{opacity:0}}.v46{animation:v46 28s linear infinite}
+@keyframes v47{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}46.429%{opacity:1}46.446%{opacity:0}100%{opacity:0}}.v47{animation:v47 28s linear infinite}
+@keyframes v48{0%{opacity:0}50.357%{opacity:0}50.375%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v48{animation:v48 28s linear infinite}
+@keyframes v49{0%{opacity:0}7.143%{opacity:0}7.161%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v49{animation:v49 28s linear infinite}
+@keyframes v50{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v50{animation:v50 28s linear infinite}
+@keyframes v51{0%{opacity:0}50.357%{opacity:0}50.375%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v51{animation:v51 28s linear infinite}
+@keyframes v52{0%{opacity:1}7.143%{opacity:1}7.161%{opacity:0}97.5%{opacity:0}97.518%{opacity:1}100%{opacity:1}}.v52{animation:v52 28s linear infinite}
+@keyframes m53{0%{transform:translate(0px,0px)}7.143%{transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}7.571%{transform:translate(0px,31px)}23.571%{transform:translate(0px,31px);animation-timing-function:cubic-bezier(.4,0,.2,1)}24%{transform:translate(0px,62px)}46.429%{transform:translate(0px,62px);animation-timing-function:cubic-bezier(.4,0,.2,1)}46.857%{transform:translate(0px,31px)}50.357%{transform:translate(0px,31px);animation-timing-function:cubic-bezier(.4,0,.2,1)}50.786%{transform:translate(0px,93px)}97.5%{transform:translate(0px,93px);animation-timing-function:cubic-bezier(.4,0,.2,1)}97.929%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}.m53{animation:m53 28s linear infinite}
+@keyframes m54{0%{transform:translate(0px,0px)}69.107%{transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}71.429%{transform:translate(118px,0px)}97.5%{transform:translate(118px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}99.821%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}.m54{animation:m54 28s linear infinite}
+@keyframes m55{0%{transform:translate(0px,0px)}7.143%{transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}7.786%{transform:translate(108px,0px)}50.357%{transform:translate(108px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}51%{transform:translate(214px,0px)}97.5%{transform:translate(214px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}98.143%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}.m55{animation:m55 28s linear infinite}
+@keyframes m56{0%{transform:translate(0px,0px)}50.357%{transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}51%{transform:translate(106px,0px)}97.5%{transform:translate(106px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}98.143%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}.m56{animation:m56 28s linear infinite}
+@keyframes m57{0%{transform:translate(0px,0px)}50.357%{transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}51%{transform:translate(53px,0px)}97.5%{transform:translate(53px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}98.143%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}.m57{animation:m57 28s linear infinite}
+@keyframes v58{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}41.071%{opacity:1}41.089%{opacity:0}100%{opacity:0}}.v58{animation:v58 28s linear infinite}
+@keyframes v59{0%{opacity:0}37.679%{opacity:0}37.696%{opacity:1}41.071%{opacity:1}41.089%{opacity:0}100%{opacity:0}}.v59{animation:v59 28s linear infinite}
+@keyframes v60{0%{opacity:0}41.071%{opacity:0}41.089%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v60{animation:v60 28s linear infinite}
+@keyframes v61{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}41.071%{opacity:1}41.089%{opacity:0}100%{opacity:0}}.v61{animation:v61 28s linear infinite}
+@keyframes v62{0%{opacity:0}41.071%{opacity:0}41.089%{opacity:1}46.429%{opacity:1}46.446%{opacity:0}100%{opacity:0}}.v62{animation:v62 28s linear infinite}
+@keyframes v63{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}37.679%{opacity:1}37.696%{opacity:0}100%{opacity:0}}.v63{animation:v63 28s linear infinite}
+@keyframes v64{0%{opacity:0}50.357%{opacity:0}50.375%{opacity:1}63.75%{opacity:1}63.768%{opacity:0}100%{opacity:0}}.v64{animation:v64 28s linear infinite}
+@keyframes v65{0%{opacity:0}63.75%{opacity:0}63.768%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v65{animation:v65 28s linear infinite}
+@keyframes v66{0%{opacity:0}75%{opacity:0}75.893%{opacity:1}83.571%{opacity:1}84.464%{opacity:0}100%{opacity:0}}.v66{animation:v66 28s linear infinite}
+@keyframes v67{0%{opacity:1}7.143%{opacity:1}7.161%{opacity:0}97.5%{opacity:0}97.518%{opacity:1}100%{opacity:1}}.v67{animation:v67 28s linear infinite}
+@keyframes v68{0%{opacity:0}7.143%{opacity:0}7.161%{opacity:1}23.571%{opacity:1}23.589%{opacity:0}100%{opacity:0}}.v68{animation:v68 28s linear infinite}
+@keyframes v69{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}50.357%{opacity:1}50.375%{opacity:0}100%{opacity:0}}.v69{animation:v69 28s linear infinite}
+@keyframes v70{0%{opacity:0}50.357%{opacity:0}50.375%{opacity:1}97.5%{opacity:1}97.518%{opacity:0}100%{opacity:0}}.v70{animation:v70 28s linear infinite}
+@keyframes v71{0%{opacity:0}23.571%{opacity:0}23.589%{opacity:1}35.357%{opacity:1}35.375%{opacity:0}100%{opacity:0}}.v71{animation:v71 28s linear infinite}
+@keyframes v72{0%{opacity:0}50.357%{opacity:0}50.375%{opacity:1}61.071%{opacity:1}61.089%{opacity:0}100%{opacity:0}}.v72{animation:v72 28s linear infinite}
+@keyframes v73{0%{opacity:0}11.071%{opacity:0}11.089%{opacity:1}18.571%{opacity:1}18.589%{opacity:0}27.857%{opacity:0}27.875%{opacity:1}34.286%{opacity:1}34.304%{opacity:0}53.929%{opacity:0}53.946%{opacity:1}60%{opacity:1}60.018%{opacity:0}100%{opacity:0}}.v73{animation:v73 28s linear infinite}
+@keyframes v74{0%{opacity:0}34.286%{opacity:0}34.304%{opacity:1}41.071%{opacity:1}41.089%{opacity:0}60%{opacity:0}60.018%{opacity:1}68.929%{opacity:1}68.946%{opacity:0}100%{opacity:0}}.v74{animation:v74 28s linear infinite}
+@keyframes v75{0%{opacity:1}69.286%{opacity:1}70.179%{opacity:0}97.5%{opacity:0}98.393%{opacity:1}100%{opacity:1}}.v75{animation:v75 28s linear infinite}
+@keyframes v76{0%{opacity:0}70.179%{opacity:0}71.071%{opacity:1}97.5%{opacity:1}98.393%{opacity:0}100%{opacity:0}}.v76{animation:v76 28s linear infinite}
+@keyframes m77{0%{transform:translate(0px,0px)}69.107%{transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}71.429%{transform:translate(236px,0px)}97.5%{transform:translate(236px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}99.821%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}.m77{animation:m77 28s linear infinite}
+@keyframes v78{0%{opacity:0}19.464%{opacity:0}19.75%{opacity:1}23.857%{opacity:1}24.143%{opacity:0}46.607%{opacity:0}46.893%{opacity:1}50.643%{opacity:1}50.929%{opacity:0}100%{opacity:0}}.v78{animation:v78 28s linear infinite}
+@keyframes v79{0%{opacity:0}21.429%{opacity:0}21.446%{opacity:1}23.929%{opacity:1}23.946%{opacity:0}100%{opacity:0}}.v79{animation:v79 28s linear infinite}
+@keyframes v80{0%{opacity:0}48.571%{opacity:0}48.589%{opacity:1}50.714%{opacity:1}50.732%{opacity:0}100%{opacity:0}}.v80{animation:v80 28s linear infinite}
+@keyframes v81{0%{opacity:0}89.286%{opacity:0}89.821%{opacity:1}97.5%{opacity:1}98.036%{opacity:0}100%{opacity:0}}.v81{animation:v81 28s linear infinite}
+@keyframes v82{0%{opacity:0}83.214%{opacity:0}84.643%{opacity:1}98.393%{opacity:1}99.821%{opacity:0}100%{opacity:0}}.v82{animation:v82 28s linear infinite}
+@keyframes mouse{0%{transform:translate(560px,460px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}3.571%{transform:translate(560px,460px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}6.786%{transform:translate(300px,322px) scale(1)}7.143%{transform:translate(300px,322px) scale(0.8)}7.571%{transform:translate(300px,322px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}8.036%{transform:translate(300px,322px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}10.714%{transform:translate(1038px,274px) scale(1)}11.071%{transform:translate(1038px,274px) scale(0.8)}11.5%{transform:translate(1038px,274px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}16.25%{transform:translate(1038px,274px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}18.929%{transform:translate(290px,352px) scale(1)}19.286%{transform:translate(290px,352px) scale(0.8)}19.714%{transform:translate(290px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}20.536%{transform:translate(290px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}23.214%{transform:translate(374px,397px) scale(1)}23.571%{transform:translate(374px,397px) scale(0.8)}24%{transform:translate(374px,397px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}24.821%{transform:translate(374px,397px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}27.5%{transform:translate(1038px,274px) scale(1)}27.857%{transform:translate(1038px,274px) scale(0.8)}28.286%{transform:translate(1038px,274px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}31.25%{transform:translate(1038px,274px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}33.929%{transform:translate(1038px,352px) scale(1)}34.286%{transform:translate(1038px,352px) scale(0.8)}34.714%{transform:translate(1038px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}38.036%{transform:translate(1038px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}40.714%{transform:translate(1073px,430px) scale(1)}41.071%{transform:translate(1073px,430px) scale(0.8)}41.5%{transform:translate(1073px,430px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}43.393%{transform:translate(1073px,430px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}46.071%{transform:translate(290px,352px) scale(1)}46.429%{transform:translate(290px,352px) scale(0.8)}46.857%{transform:translate(290px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}47.321%{transform:translate(290px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}50%{transform:translate(374px,424px) scale(1)}50.357%{transform:translate(374px,424px) scale(0.8)}50.786%{transform:translate(374px,424px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}53.571%{transform:translate(1038px,274px) scale(1)}53.929%{transform:translate(1038px,274px) scale(0.8)}54.357%{transform:translate(1038px,274px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}56.964%{transform:translate(1038px,274px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}59.643%{transform:translate(1038px,352px) scale(1)}60%{transform:translate(1038px,352px) scale(0.8)}60.429%{transform:translate(1038px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}65.893%{transform:translate(1038px,352px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}68.571%{transform:translate(1125px,152px) scale(1)}68.929%{transform:translate(1125px,152px) scale(0.8)}69.357%{transform:translate(1125px,152px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}72.143%{transform:translate(1125px,152px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}75%{transform:translate(488px,578px) scale(1)}84.286%{transform:translate(488px,578px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}88.929%{transform:translate(105px,138px) scale(1)}98.214%{transform:translate(105px,138px) scale(1);animation-timing-function:cubic-bezier(.4,0,.2,1)}100%{transform:translate(560px,460px) scale(1)}}.mouse{animation:mouse 28s linear infinite}
+@keyframes r83{0%{opacity:0;transform:scale(.2)}7.107%{opacity:0;transform:scale(.2)}7.143%{opacity:.8;transform:scale(.2)}8.75%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r83{animation:r83 28s linear infinite}
+@keyframes r84{0%{opacity:0;transform:scale(.2)}11.036%{opacity:0;transform:scale(.2)}11.071%{opacity:.8;transform:scale(.2)}12.679%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r84{animation:r84 28s linear infinite}
+@keyframes r85{0%{opacity:0;transform:scale(.2)}19.25%{opacity:0;transform:scale(.2)}19.286%{opacity:.8;transform:scale(.2)}20.893%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r85{animation:r85 28s linear infinite}
+@keyframes r86{0%{opacity:0;transform:scale(.2)}23.536%{opacity:0;transform:scale(.2)}23.571%{opacity:.8;transform:scale(.2)}25.179%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r86{animation:r86 28s linear infinite}
+@keyframes r87{0%{opacity:0;transform:scale(.2)}27.821%{opacity:0;transform:scale(.2)}27.857%{opacity:.8;transform:scale(.2)}29.464%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r87{animation:r87 28s linear infinite}
+@keyframes r88{0%{opacity:0;transform:scale(.2)}34.25%{opacity:0;transform:scale(.2)}34.286%{opacity:.8;transform:scale(.2)}35.893%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r88{animation:r88 28s linear infinite}
+@keyframes r89{0%{opacity:0;transform:scale(.2)}41.036%{opacity:0;transform:scale(.2)}41.071%{opacity:.8;transform:scale(.2)}42.679%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r89{animation:r89 28s linear infinite}
+@keyframes r90{0%{opacity:0;transform:scale(.2)}46.393%{opacity:0;transform:scale(.2)}46.429%{opacity:.8;transform:scale(.2)}48.036%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r90{animation:r90 28s linear infinite}
+@keyframes r91{0%{opacity:0;transform:scale(.2)}50.321%{opacity:0;transform:scale(.2)}50.357%{opacity:.8;transform:scale(.2)}51.964%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r91{animation:r91 28s linear infinite}
+@keyframes r92{0%{opacity:0;transform:scale(.2)}53.893%{opacity:0;transform:scale(.2)}53.929%{opacity:.8;transform:scale(.2)}55.536%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r92{animation:r92 28s linear infinite}
+@keyframes r93{0%{opacity:0;transform:scale(.2)}59.964%{opacity:0;transform:scale(.2)}60%{opacity:.8;transform:scale(.2)}61.607%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r93{animation:r93 28s linear infinite}
+@keyframes r94{0%{opacity:0;transform:scale(.2)}68.893%{opacity:0;transform:scale(.2)}68.929%{opacity:.8;transform:scale(.2)}70.536%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}.r94{animation:r94 28s linear infinite}
+@keyframes v95{0%{opacity:1}5%{opacity:1}5.714%{opacity:0}100%{opacity:0}}.v95{animation:v95 28s linear infinite}
+@keyframes v96{0%{opacity:0}5.893%{opacity:0}6.607%{opacity:1}17.143%{opacity:1}17.857%{opacity:0}100%{opacity:0}}.v96{animation:v96 28s linear infinite}
+@keyframes v97{0%{opacity:0}18.036%{opacity:0}18.75%{opacity:1}25.714%{opacity:1}26.429%{opacity:0}100%{opacity:0}}.v97{animation:v97 28s linear infinite}
+@keyframes v98{0%{opacity:0}26.607%{opacity:0}27.321%{opacity:1}43.929%{opacity:1}44.643%{opacity:0}100%{opacity:0}}.v98{animation:v98 28s linear infinite}
+@keyframes v99{0%{opacity:0}44.821%{opacity:0}45.536%{opacity:1}66.786%{opacity:1}67.5%{opacity:0}100%{opacity:0}}.v99{animation:v99 28s linear infinite}
+@keyframes v100{0%{opacity:0}67.679%{opacity:0}68.393%{opacity:1}73.929%{opacity:1}74.643%{opacity:0}100%{opacity:0}}.v100{animation:v100 28s linear infinite}
+@keyframes v101{0%{opacity:0}74.821%{opacity:0}75.536%{opacity:1}82.857%{opacity:1}83.571%{opacity:0}100%{opacity:0}}.v101{animation:v101 28s linear infinite}
+@keyframes v102{0%{opacity:0}83.75%{opacity:0}84.464%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v102{animation:v102 28s linear infinite}
+@keyframes v103{0%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v103{animation:v103 28s linear infinite}
+@keyframes v104{0%{opacity:0}5.357%{opacity:0}6.071%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v104{animation:v104 28s linear infinite}
+@keyframes v105{0%{opacity:0}17.5%{opacity:0}18.214%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v105{animation:v105 28s linear infinite}
+@keyframes v106{0%{opacity:0}26.071%{opacity:0}26.786%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v106{animation:v106 28s linear infinite}
+@keyframes v107{0%{opacity:0}44.286%{opacity:0}45%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v107{animation:v107 28s linear infinite}
+@keyframes v108{0%{opacity:0}67.143%{opacity:0}67.857%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v108{animation:v108 28s linear infinite}
+@keyframes v109{0%{opacity:0}74.286%{opacity:0}75%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v109{animation:v109 28s linear infinite}
+@keyframes v110{0%{opacity:0}83.214%{opacity:0}83.929%{opacity:1}98.929%{opacity:1}99.643%{opacity:0}100%{opacity:0}}.v110{animation:v110 28s linear infinite}
+}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#185c37"/><stop offset="1" stop-color="#0f3a22"/></linearGradient><clipPath id="app"><rect width="1152" height="606" rx="10"/></clipPath></defs>
+<rect width="1200" height="718" rx="18" fill="url(#bg)"/>
+<g class="v95"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">1</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Partez d’un onglet vide</text></g>
+<g class="v96"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">2</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Ajoutez un groupe et nommez-le</text></g>
+<g class="v97"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">3</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Clic droit : ajoutez un bouton</text></g>
+<g class="v98"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">4</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Nom, image, taille : l’aperçu suit en direct</text></g>
+<g class="v99"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">5</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Ajoutez un menu de la même façon</text></g>
+<g class="v100"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">6</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Repliez les propriétés : l’aperçu s’agrandit</text></g>
+<g class="v101"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">7</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Le ruban est contrôlé en permanence</text></g>
+<g class="v102"><circle cx="46" cy="44" r="19" fill="#37d98c"/><text x="46" y="52" font-size="22" fill="#0f3a22" class="b" text-anchor="middle">8</text><text x="80" y="53" font-size="27" fill="#fff" class="b">Enregistrez : votre ruban est dans Excel</text></g>
+<rect x="956" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v103"><rect x="956" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="983" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v104"><rect x="983" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="1010" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v105"><rect x="1010" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="1037" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v106"><rect x="1037" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="1064" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v107"><rect x="1064" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="1091" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v108"><rect x="1091" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="1118" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v109"><rect x="1118" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g><rect x="1145" y="40" width="20" height="7" rx="3.500" fill="#fff" fill-opacity=".25"/><g class="v110"><rect x="1145" y="40" width="20" height="7" rx="3.500" fill="#37d98c"/></g>
+<g transform="translate(24,88)"><rect y="4" width="1152" height="606" rx="10" fill="#000" fill-opacity=".3"/><g clip-path="url(#app)"><rect width="1152" height="606" fill="#fff"/>
+<rect width="1152" height="58" fill="#217346"/>
+<rect x="16" y="10" width="38" height="38" rx="11" fill="#fff"/>
+<g transform="translate(24,18) scale(0.9166666666666666)" fill="none" stroke="#217346" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></g>
+<text x="64" y="29" font-size="18" class="b" fill="#fff">CustomUI <tspan fill="#c9e6d3">Studio</tspan></text>
+<text x="64" y="45" font-size="9.5" fill="#bfe0cb" letter-spacing="1">EXCEL RIBBON DESIGNER</text>
+<path d="M224 13v32" stroke="#fff" stroke-opacity=".35"/>
+<text x="242" y="35" font-size="16" fill="#fff">Mon premier ruban</text>
+<g class="v52"><rect x="420" y="18" width="74" height="23" rx="5" fill="#4d8f6b"/><text x="457" y="34" font-size="12.5" fill="#fff" text-anchor="middle">Local</text></g>
+<g class="v49"><rect x="420" y="18" width="84" height="23" rx="5" fill="#fff4d6"/><circle cx="432" cy="29.500" r="3" fill="#7a4b00"/><text x="440" y="34" font-size="12.5" fill="#7a4b00" class="b">Modifié</text></g>
+<rect x="748" y="12" width="40" height="34" rx="7" fill="#3d8560" stroke="#7fb396"/>
+<g transform="translate(759,20) scale(0.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></g>
+<rect x="796" y="12" width="40" height="34" rx="7" fill="#3d8560" stroke="#7fb396"/>
+<g transform="translate(807,20) scale(0.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13"/></g>
+<rect x="844" y="12" width="40" height="34" rx="7" fill="#3d8560" stroke="#7fb396"/>
+<g transform="translate(855,20) scale(0.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></g>
+<rect x="892" y="12" width="40" height="34" rx="7" fill="#3d8560" stroke="#7fb396"/>
+<g transform="translate(903,20) scale(0.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/></g>
+<rect x="940" y="12" width="40" height="34" rx="7" fill="#3d8560" stroke="#7fb396"/>
+<g transform="translate(951,20) scale(0.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></g>
+<rect x="992" y="12" width="144" height="34" rx="7" fill="#fff"/>
+<g transform="translate(1005,20) scale(0.7083333333333334)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></g>
+<text x="1029" y="34" font-size="14" fill="#185c37" class="b">Exporter XML</text>
+<path d="M210.500 58V606" stroke="#d4d4d4"/>
+<text x="18" y="84" font-size="11" fill="#6b6b6b" class="b" letter-spacing="1">ESPACE DE TRAVAIL</text>
+<rect x="8" y="94" width="194" height="30" rx="7" fill="#e3f1e8" stroke="#b7d7c4"/>
+<g transform="translate(18,100) scale(0.7083333333333334)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></g>
+<text x="44" y="114" font-size="13.5" fill="#185c37">Constructeur visuel</text>
+<g transform="translate(18,131) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></g>
+<text x="44" y="145" font-size="13.5" fill="#5f5f5f">Éditeur XML</text>
+<g transform="translate(18,162) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+<text x="44" y="176" font-size="13.5" fill="#5f5f5f">Callbacks VBA</text>
+<g transform="translate(18,193) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><circle cx="10" cy="12" r="2"/><path d="m20 17-1.296-1.296a2.41 2.41 0 0 0-3.408 0L9 22"/></g>
+<text x="44" y="207" font-size="13.5" fill="#5f5f5f">Bibliothèque d’images</text>
+<g transform="translate(18,224) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></g>
+<text x="44" y="238" font-size="13.5" fill="#5f5f5f">Bibliothèque imageMso</text>
+<g transform="translate(18,255) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></g>
+<text x="44" y="269" font-size="13.5" fill="#5f5f5f">Bibliothèque</text>
+<g transform="translate(18,286) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="7" x="3" y="3" rx="1"/><rect width="9" height="7" x="3" y="14" rx="1"/><rect width="5" height="7" x="16" y="14" rx="1"/></g>
+<text x="44" y="300" font-size="13.5" fill="#5f5f5f">Modèles</text>
+<g transform="translate(18,317) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></g>
+<text x="44" y="331" font-size="13.5" fill="#5f5f5f">Assistant IA</text>
+<g transform="translate(18,348) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4"/><path d="M2 8h20"/><path d="M6 4v4"/></g>
+<text x="44" y="362" font-size="13.5" fill="#5f5f5f">Catalogue idMso</text>
+<path d="M16 382H194" stroke="#e4ebe6"/>
+<text x="18" y="408" font-size="11" fill="#6b6b6b" class="b" letter-spacing="1">STRUCTURE DU RUBAN</text>
+<g class="m53"><rect x="8" y="420" width="194" height="29" rx="6" fill="#e3f1e8"/></g>
+<g transform="translate(18,427) scale(0.625)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4"/><path d="M2 8h20"/><path d="M6 4v4"/></g>
+<text x="40" y="439" font-size="13.5" fill="#33433a">Mon nouvel onglet</text>
+<g class="v49"><g transform="translate(32,458) scale(0.625)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></g><g class="v0"><text x="54" y="470" font-size="13.5" fill="#33433a">Nouveau groupe</text></g><g class="v1"><text x="54" y="470" font-size="13.5" fill="#33433a">C</text></g><g class="v2"><text x="54" y="470" font-size="13.5" fill="#33433a">Co</text></g><g class="v3"><text x="54" y="470" font-size="13.5" fill="#33433a">Com</text></g><g class="v4"><text x="54" y="470" font-size="13.5" fill="#33433a">Comm</text></g><g class="v5"><text x="54" y="470" font-size="13.5" fill="#33433a">Comma</text></g><g class="v6"><text x="54" y="470" font-size="13.5" fill="#33433a">Comman</text></g><g class="v7"><text x="54" y="470" font-size="13.5" fill="#33433a">Command</text></g><g class="v8"><text x="54" y="470" font-size="13.5" fill="#33433a">Commande</text></g><g class="v9"><text x="54" y="470" font-size="13.5" fill="#33433a">Commandes</text></g></g>
+<g class="v50"><circle cx="56" cy="497" r="3" fill="#217346"/><g class="v10"><text x="68" y="501" font-size="13.5" fill="#33433a">Bouton</text></g><g class="v11"><text x="68" y="501" font-size="13.5" fill="#33433a">N</text></g><g class="v12"><text x="68" y="501" font-size="13.5" fill="#33433a">No</text></g><g class="v13"><text x="68" y="501" font-size="13.5" fill="#33433a">Nou</text></g><g class="v14"><text x="68" y="501" font-size="13.5" fill="#33433a">Nouv</text></g><g class="v15"><text x="68" y="501" font-size="13.5" fill="#33433a">Nouve</text></g><g class="v16"><text x="68" y="501" font-size="13.5" fill="#33433a">Nouvea</text></g><g class="v17"><text x="68" y="501" font-size="13.5" fill="#33433a">Nouveau</text></g></g>
+<g class="v51"><circle cx="56" cy="528" r="3" fill="#217346"/><g class="v18"><text x="68" y="532" font-size="13.5" fill="#33433a">Menu</text></g><g class="v19"><text x="68" y="532" font-size="13.5" fill="#33433a">R</text></g><g class="v20"><text x="68" y="532" font-size="13.5" fill="#33433a">Ra</text></g><g class="v21"><text x="68" y="532" font-size="13.5" fill="#33433a">Rap</text></g><g class="v22"><text x="68" y="532" font-size="13.5" fill="#33433a">Rapp</text></g><g class="v23"><text x="68" y="532" font-size="13.5" fill="#33433a">Rappo</text></g><g class="v24"><text x="68" y="532" font-size="13.5" fill="#33433a">Rappor</text></g><g class="v25"><text x="68" y="532" font-size="13.5" fill="#33433a">Rapport</text></g><g class="v26"><text x="68" y="532" font-size="13.5" fill="#33433a">Rapports</text></g></g>
+<rect x="211" y="58" width="941" height="70" fill="#e3f1e8"/>
+<text x="228" y="82" font-size="11" fill="#185c37" class="b" letter-spacing="1.200">ÉDITEUR DE RUBAN / EXCEL</text>
+<text x="228" y="113" font-size="26" fill="#1e3d2b" class="b">Constructeur visuel</text>
+<path d="M211 128.500H1152M211 174.500H1152" stroke="#d0d8d3"/>
+<g transform="translate(228,142) scale(0.7916666666666666)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></g>
+<text x="256" y="157" font-size="15" fill="#262626" class="b">Aperçu du ruban</text>
+<rect x="392" y="140" width="82" height="23" rx="5" fill="#e3f1e8"/>
+<text x="433" y="156" font-size="11" fill="#217346" class="b" text-anchor="middle">EN DIRECT</text>
+<rect x="226" y="188" width="866" height="348" rx="8" fill="#f3f3f3" stroke="#dcdcdc"/>
+<rect x="236" y="196" width="20" height="20" rx="4" fill="#217346"/>
+<text x="246" y="211" font-size="13" fill="#fff" class="b" text-anchor="middle">X</text>
+<text x="266" y="211" font-size="13.5" fill="#333">Mon premier ruban  –  Excel</text>
+<g class="m54"><rect x="560" y="193" width="150" height="26" rx="5" fill="#fff" stroke="#d0d0d0"/><g transform="translate(570,199) scale(0.5833333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g><text x="592" y="211" font-size="13" fill="#6b6b6b">Rechercher</text></g>
+<text x="246" y="243" font-size="13.5" fill="#333">Fichier</text>
+<text x="314" y="243" font-size="13.5" fill="#1e3d2b" class="b">Mon nouvel onglet</text>
+<rect x="312" y="252" width="124.6" height="2.500" rx="1" fill="#217346"/>
+<rect x="234" y="260" width="850" height="140" rx="6" fill="#fff" stroke="#d6d6d6"/>
+<path d="M234 372.500H1084" stroke="#d6d6d6"/>
+<g transform="translate(246,379) scale(0.5833333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></g>
+<text x="266" y="391" font-size="13" fill="#6b6b6b">Annuler</text>
+<g transform="translate(332,379) scale(0.5833333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13"/></g>
+<text x="352" y="391" font-size="13" fill="#6b6b6b">Refaire</text>
+<rect x="260" y="424" width="832" height="90" fill="#fff"/><path d="M260.5 402V514M318.5 402V514M376.5 402V514M434.5 402V514M492.5 402V514M550.5 402V514M608.5 402V514M666.5 402V514M724.5 402V514M782.5 402V514M840.5 402V514M898.5 402V514M956.5 402V514M1014.5 402V514M1072.5 402V514M226 424.5H1092M226 446.5H1092M226 468.5H1092M226 490.5H1092M226 512.5H1092" stroke="#e2e2e2" fill="none"/>
+<text x="289" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">A</text>
+<text x="347" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">B</text>
+<text x="405" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">C</text>
+<text x="463" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">D</text>
+<text x="521" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">E</text>
+<text x="579" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">F</text>
+<text x="637" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">G</text>
+<text x="695" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">H</text>
+<text x="753" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">I</text>
+<text x="811" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">J</text>
+<text x="869" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">K</text>
+<text x="927" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">L</text>
+<text x="985" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">M</text>
+<text x="1043" y="418" font-size="11.5" fill="#6b6b6b" text-anchor="middle">N</text>
+<text x="243" y="440" font-size="11.5" fill="#6b6b6b" text-anchor="middle">1</text>
+<text x="243" y="462" font-size="11.5" fill="#6b6b6b" text-anchor="middle">2</text>
+<text x="243" y="484" font-size="11.5" fill="#6b6b6b" text-anchor="middle">3</text>
+<text x="243" y="506" font-size="11.5" fill="#6b6b6b" text-anchor="middle">4</text>
+<path d="M227 514H1091V528a8 8 0 0 1-8 8H235a8 8 0 0 1-8-8z" fill="#f3f3f3"/>
+<text x="240" y="530" font-size="11.5" fill="#6b6b6b">Prêt</text>
+<g class="m55"><rect x="240" y="272" width="163" height="82" rx="5" fill="#fdfdfd" stroke="#c9c9c9" stroke-dasharray="3 3"/><g transform="translate(249,304) scale(0.7083333333333334)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></g><text x="272" y="317" font-size="13" fill="#6b6b6b">Ajouter un groupe</text></g>
+<g class="v49"><g class="m56"><path d="M344.5 264V368" stroke="#dedede"/></g><g class="m57"><g class="v0"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Nouveau groupe</text></g><g class="v1"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">C</text></g><g class="v2"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Co</text></g><g class="v3"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Com</text></g><g class="v4"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Comm</text></g><g class="v5"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Comma</text></g><g class="v6"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Comman</text></g><g class="v7"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Command</text></g><g class="v8"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Commande</text></g><g class="v9"><text x="290" y="366" font-size="12.5" fill="#333" text-anchor="middle">Commandes</text></g></g></g>
+<g class="v61"><rect x="242" y="266" width="98" height="27" rx="4" fill="#eff6f1" stroke="#bfe0cb"/></g>
+<g class="v62"><rect x="252" y="266" width="76" height="84" rx="4" fill="#eff6f1" stroke="#bfe0cb"/></g>
+<g class="v58"><g class="v63"><g class="v10"><text x="250" y="284" font-size="13" fill="#262626">Bouton</text></g><g class="v11"><text x="250" y="284" font-size="13" fill="#262626">N</text></g><g class="v12"><text x="250" y="284" font-size="13" fill="#262626">No</text></g><g class="v13"><text x="250" y="284" font-size="13" fill="#262626">Nou</text></g><g class="v14"><text x="250" y="284" font-size="13" fill="#262626">Nouv</text></g><g class="v15"><text x="250" y="284" font-size="13" fill="#262626">Nouve</text></g><g class="v16"><text x="250" y="284" font-size="13" fill="#262626">Nouvea</text></g><g class="v17"><text x="250" y="284" font-size="13" fill="#262626">Nouveau</text></g></g><g class="v59"><g transform="translate(248,271) scale(0.53125)"><path d="M7 2h12l7 7v21H7z" fill="#fff" stroke="#5c6670" stroke-width="1.600"/><path d="M19 2v7h7" fill="none" stroke="#5c6670" stroke-width="1.600"/></g><text x="271" y="284" font-size="13" fill="#262626">Nouveau</text></g></g>
+<g class="v60"><g transform="translate(272,274) scale(1.125)"><path d="M7 2h12l7 7v21H7z" fill="#fff" stroke="#5c6670" stroke-width="1.600"/><path d="M19 2v7h7" fill="none" stroke="#5c6670" stroke-width="1.600"/></g><text x="290" y="332" font-size="13" fill="#262626" text-anchor="middle">Nouveau</text></g>
+<g class="v51"><rect x="342" y="266" width="104" height="27" rx="4" fill="#eff6f1" stroke="#bfe0cb"/><g class="v64"><g class="v18"><text x="350" y="284" font-size="13" fill="#262626">Menu<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v19"><text x="350" y="284" font-size="13" fill="#262626">R<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v20"><text x="350" y="284" font-size="13" fill="#262626">Ra<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v21"><text x="350" y="284" font-size="13" fill="#262626">Rap<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v22"><text x="350" y="284" font-size="13" fill="#262626">Rapp<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v23"><text x="350" y="284" font-size="13" fill="#262626">Rappo<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v24"><text x="350" y="284" font-size="13" fill="#262626">Rappor<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v25"><text x="350" y="284" font-size="13" fill="#262626">Rapport<tspan dx="5" font-size="18">▾</tspan></text></g><g class="v26"><text x="350" y="284" font-size="13" fill="#262626">Rapports<tspan dx="5" font-size="18">▾</tspan></text></g></g><g class="v65"><g transform="translate(347,271) scale(0.53125)"><path d="M4 14h7v15H4z" fill="#5f6b76"/><path d="M12.500 4h7v25h-7z" fill="#2b88d8"/><path d="M21 10h7v19h-7z" fill="#21a366"/></g><text x="369" y="284" font-size="13" fill="#262626">Rapports<tspan dx="5" font-size="18">▾</tspan></text></g></g>
+<rect x="226" y="548" width="866" height="44" rx="8" fill="#fff" stroke="#dcdcdc"/>
+<g transform="translate(238,562) scale(0.6666666666666666)" fill="none" stroke="#6b6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+<text x="264" y="575" font-size="15" fill="#262626" class="b">Problèmes</text>
+<g class="v66"><rect x="350" y="554" width="158" height="32" rx="8" fill="#d3f0de" stroke="#21a366"/></g>
+<g transform="translate(360,561) scale(0.75)" fill="none" stroke="#217346" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></g>
+<text x="386" y="575" font-size="15" fill="#217346" class="b">Aucun problème</text>
+<g class="m77"><path d="M848 187V188a8 8 0 0 1 8 8V528a8 8 0 0 1-8 8v1H874V187z" fill="#fff"/><path d="M848 188a8 8 0 0 1 8 8V528a8 8 0 0 1-8 8" fill="none" stroke="#dcdcdc"/>
+<path d="M848 547V548a8 8 0 0 1 8 8V584a8 8 0 0 1-8 8v1H874V547z" fill="#fff"/><path d="M848 548a8 8 0 0 1 8 8V584a8 8 0 0 1-8 8" fill="none" stroke="#dcdcdc"/>
+<path d="M847.5 262v136" stroke="#d6d6d6"/><rect x="848" y="255" width="7.500" height="146" fill="#f3f3f3"/>
+<path d="M764 206h11M798 201h10v10h-10zM832 201l10 10m0-10l-10 10" fill="none" stroke="#444" stroke-width="1.300"/>
+<rect x="808" y="226" width="38" height="25" rx="5" fill="#fff" stroke="#d0d0d0"/>
+<text x="827" y="243" font-size="12" fill="#333" class="b" text-anchor="middle">Alt</text>
+<g class="v67"><text x="842" y="530" font-size="11.5" fill="#6b6b6b" text-anchor="end">0 groupe(s) · 0 contrôle(s)</text></g>
+<g class="v68"><text x="842" y="530" font-size="11.5" fill="#6b6b6b" text-anchor="end">1 groupe(s) · 0 contrôle(s)</text></g>
+<g class="v69"><text x="842" y="530" font-size="11.5" fill="#6b6b6b" text-anchor="end">1 groupe(s) · 1 contrôle(s)</text></g>
+<g class="v70"><text x="842" y="530" font-size="11.5" fill="#6b6b6b" text-anchor="end">1 groupe(s) · 2 contrôle(s)</text></g>
+<text x="842" y="575" font-size="12" fill="#6b6b6b" text-anchor="end">Contrôlé par : schéma Microsoft CustomUI</text>
+<rect x="872" y="129" width="600" height="478" fill="#fff"/><path d="M872.5 129V606" stroke="#d0d0d0"/>
+<g class="v75"><path d="M872 174.500H1152" stroke="#d0d8d3"/><g transform="translate(888,142) scale(0.75)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></g><text x="915" y="157" font-size="15" fill="#262626" class="b">Propriétés</text><g transform="translate(1116,142) scale(0.7916666666666666)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/><path d="m8 9 3 3-3 3"/></g><g class="v45"><rect x="1032" y="140" width="72" height="23" rx="5" fill="#e3f1e8"/><text x="1068" y="156" font-size="11" fill="#185c37" text-anchor="middle">ONGLET</text></g><g class="v46"><rect x="1032" y="140" width="72" height="23" rx="5" fill="#e3f1e8"/><text x="1068" y="156" font-size="11" fill="#185c37" text-anchor="middle">GROUPE</text></g><g class="v47"><rect x="1032" y="140" width="72" height="23" rx="5" fill="#e3f1e8"/><text x="1068" y="156" font-size="11" fill="#185c37" text-anchor="middle">BOUTON</text></g><g class="v48"><rect x="1032" y="140" width="72" height="23" rx="5" fill="#e3f1e8"/><text x="1068" y="156" font-size="11" fill="#185c37" text-anchor="middle">MENU</text></g><rect x="888" y="188" width="119" height="33" rx="7" fill="#fff" stroke="#d0d0d0"/><g transform="translate(901,197) scale(0.625)" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="15" x2="15" y1="12" y2="18"/><line x1="12" x2="18" y1="15" y2="15"/><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g><text x="923" y="209" font-size="13.5" fill="#262626" class="b">Dupliquer</text><rect x="1017" y="188" width="119" height="33" rx="7" fill="#fff" stroke="#d0d0d0"/><g transform="translate(1036,197) scale(0.625)" fill="none" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g><text x="1058" y="209" font-size="13.5" fill="#262626" class="b">Copier</text><g class="v45"><text x="888" y="246" font-size="13" fill="#5f5f5f" class="b">Nom de l’onglet</text><rect x="888" y="254" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><text x="900" y="277" font-size="14" fill="#262626">Mon nouvel onglet</text><text x="888" y="324" font-size="13" fill="#5f5f5f" class="b">Identifiant (ID)</text><rect x="888" y="332" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><text x="900" y="355" font-size="14" fill="#262626">tabTools</text></g><g class="v46"><text x="888" y="246" font-size="13" fill="#5f5f5f" class="b">Nom du groupe</text><rect x="888" y="254" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v0"><text x="900" y="277" font-size="14" fill="#262626">Nouveau groupe</text></g><g class="v1"><text x="900" y="277" font-size="14" fill="#262626">C</text></g><g class="v2"><text x="900" y="277" font-size="14" fill="#262626">Co</text></g><g class="v3"><text x="900" y="277" font-size="14" fill="#262626">Com</text></g><g class="v4"><text x="900" y="277" font-size="14" fill="#262626">Comm</text></g><g class="v5"><text x="900" y="277" font-size="14" fill="#262626">Comma</text></g><g class="v6"><text x="900" y="277" font-size="14" fill="#262626">Comman</text></g><g class="v7"><text x="900" y="277" font-size="14" fill="#262626">Command</text></g><g class="v8"><text x="900" y="277" font-size="14" fill="#262626">Commande</text></g><g class="v9"><text x="900" y="277" font-size="14" fill="#262626">Commandes</text></g><text x="888" y="324" font-size="13" fill="#5f5f5f" class="b">Identifiant (ID)</text><rect x="888" y="332" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><text x="900" y="355" font-size="14" fill="#262626">id553v4s</text></g><g class="v47"><text x="888" y="246" font-size="13" fill="#5f5f5f" class="b">Libellé</text><rect x="888" y="254" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v10"><text x="900" y="277" font-size="14" fill="#262626">Bouton</text></g><g class="v11"><text x="900" y="277" font-size="14" fill="#262626">N</text></g><g class="v12"><text x="900" y="277" font-size="14" fill="#262626">No</text></g><g class="v13"><text x="900" y="277" font-size="14" fill="#262626">Nou</text></g><g class="v14"><text x="900" y="277" font-size="14" fill="#262626">Nouv</text></g><g class="v15"><text x="900" y="277" font-size="14" fill="#262626">Nouve</text></g><g class="v16"><text x="900" y="277" font-size="14" fill="#262626">Nouvea</text></g><g class="v17"><text x="900" y="277" font-size="14" fill="#262626">Nouveau</text></g><text x="888" y="324" font-size="13" fill="#5f5f5f" class="b">Image Office · imageMso</text><rect x="888" y="332" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v71"><text x="900" y="355" font-size="14" fill="#a8a8a8">HappyFace</text></g><g class="v27"><text x="900" y="355" font-size="14" fill="#262626">F</text></g><g class="v28"><text x="900" y="355" font-size="14" fill="#262626">Fi</text></g><g class="v29"><text x="900" y="355" font-size="14" fill="#262626">Fil</text></g><g class="v30"><text x="900" y="355" font-size="14" fill="#262626">File</text></g><g class="v31"><text x="900" y="355" font-size="14" fill="#262626">FileN</text></g><g class="v32"><text x="900" y="355" font-size="14" fill="#262626">FileNe</text></g><g class="v33"><text x="900" y="355" font-size="14" fill="#262626">FileNew</text></g><text x="888" y="402" font-size="13" fill="#5f5f5f" class="b">Taille du contrôle</text><rect x="888" y="410" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v58"><rect x="892" y="414" width="119" height="28" rx="4" fill="#e3f1e8"/></g><g class="v60"><rect x="1013" y="414" width="119" height="28" rx="4" fill="#e3f1e8"/></g><text x="951" y="433" font-size="13.5" fill="#185c37" text-anchor="middle">Normale</text><text x="1073" y="433" font-size="13.5" fill="#185c37" text-anchor="middle">Grande</text></g><g class="v48"><text x="888" y="246" font-size="13" fill="#5f5f5f" class="b">Libellé</text><rect x="888" y="254" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v18"><text x="900" y="277" font-size="14" fill="#262626">Menu</text></g><g class="v19"><text x="900" y="277" font-size="14" fill="#262626">R</text></g><g class="v20"><text x="900" y="277" font-size="14" fill="#262626">Ra</text></g><g class="v21"><text x="900" y="277" font-size="14" fill="#262626">Rap</text></g><g class="v22"><text x="900" y="277" font-size="14" fill="#262626">Rapp</text></g><g class="v23"><text x="900" y="277" font-size="14" fill="#262626">Rappo</text></g><g class="v24"><text x="900" y="277" font-size="14" fill="#262626">Rappor</text></g><g class="v25"><text x="900" y="277" font-size="14" fill="#262626">Rapport</text></g><g class="v26"><text x="900" y="277" font-size="14" fill="#262626">Rapports</text></g><text x="888" y="324" font-size="13" fill="#5f5f5f" class="b">Image Office · imageMso</text><rect x="888" y="332" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v72"><text x="900" y="355" font-size="14" fill="#a8a8a8">HappyFace</text></g><g class="v34"><text x="900" y="355" font-size="14" fill="#262626">C</text></g><g class="v35"><text x="900" y="355" font-size="14" fill="#262626">Ch</text></g><g class="v36"><text x="900" y="355" font-size="14" fill="#262626">Cha</text></g><g class="v37"><text x="900" y="355" font-size="14" fill="#262626">Char</text></g><g class="v38"><text x="900" y="355" font-size="14" fill="#262626">Chart</text></g><g class="v39"><text x="900" y="355" font-size="14" fill="#262626">ChartI</text></g><g class="v40"><text x="900" y="355" font-size="14" fill="#262626">ChartIn</text></g><g class="v41"><text x="900" y="355" font-size="14" fill="#262626">ChartIns</text></g><g class="v42"><text x="900" y="355" font-size="14" fill="#262626">ChartInse</text></g><g class="v43"><text x="900" y="355" font-size="14" fill="#262626">ChartInser</text></g><g class="v44"><text x="900" y="355" font-size="14" fill="#262626">ChartInsert</text></g><text x="888" y="402" font-size="13" fill="#5f5f5f" class="b">Taille du contrôle</text><rect x="888" y="410" width="248" height="36" rx="6" fill="#fff" stroke="#d0d0d0"/><g class="v51"><rect x="892" y="414" width="119" height="28" rx="4" fill="#e3f1e8"/></g><text x="951" y="433" font-size="13.5" fill="#185c37" text-anchor="middle">Normale</text><text x="1073" y="433" font-size="13.5" fill="#185c37" text-anchor="middle">Grande</text></g><g class="v73"><rect x="888" y="254" width="248" height="36" rx="6" fill="none" stroke="#217346" stroke-width="2"/></g><g class="v74"><rect x="888" y="332" width="248" height="36" rx="6" fill="none" stroke="#217346" stroke-width="2"/></g></g>
+<g class="v76"><rect x="873" y="129" width="43" height="477" fill="#eef6f1"/><g transform="translate(885,142) scale(0.7916666666666666)" fill="none" stroke="#185c37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/><path d="m10 15-3-3 3-3"/></g><text transform="translate(890,180) rotate(90)" font-size="14" class="b" fill="#185c37">Propriétés</text></g></g>
+<g class="v78"><rect x="292" y="356" width="216" height="230" rx="7" fill="#000" fill-opacity=".12"/><rect x="290" y="352" width="216" height="228" rx="7" fill="#fff" stroke="#cfcfcf"/><text x="302" y="373" font-size="12.5" fill="#185c37" class="b">Ajouter dans « Commandes »</text><g class="v79"><rect x="295" y="384" width="206" height="26" rx="4" fill="#dcefe3"/></g><g class="v80"><rect x="295" y="411" width="206" height="26" rx="4" fill="#dcefe3"/></g><g transform="translate(303,389) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></g><text x="330" y="402" font-size="13.5" fill="#262626">Bouton</text><g transform="translate(303,416) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></g><text x="330" y="429" font-size="13.5" fill="#262626">Menu</text><g transform="translate(303,443) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="6" ry="6"/><circle cx="8" cy="12" r="2"/></g><text x="330" y="456" font-size="13.5" fill="#262626">Bouton bascule</text><g transform="translate(303,470) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></g><text x="330" y="483" font-size="13.5" fill="#262626">Case à cocher</text><g transform="translate(303,497) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h.01"/><path d="M3 18h.01"/><path d="M3 6h.01"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M8 6h13"/></g><text x="330" y="510" font-size="13.5" fill="#262626">Liste déroulante</text><g transform="translate(303,524) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></g><text x="330" y="537" font-size="13.5" fill="#262626">Galerie</text><g transform="translate(303,551) scale(0.6666666666666666)" fill="none" stroke="#4b5b52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></g><text x="330" y="564" font-size="13.5" fill="#262626">Sélecteur de date</text></g>
+<g class="v82"><rect width="1152" height="606" fill="#f0f0f0"/>
+<rect x="16" y="11" width="24" height="24" rx="5" fill="#217346"/>
+<text x="28" y="29" font-size="15" fill="#fff" class="b" text-anchor="middle">X</text>
+<text x="576" y="29" font-size="15" fill="#333" text-anchor="middle">Ventes.xlsm  –  Excel</text>
+<path d="M1040 23h12M1078 17h11v11h-11zM1118 17l11 11m0-11l-11 11" fill="none" stroke="#444" stroke-width="1.400"/>
+<text x="24" y="69" font-size="15.5" fill="#333">Fichier</text>
+<text x="99.13499999999999" y="69" font-size="15.5" fill="#333">Accueil</text>
+<text x="177.83499999999998" y="69" font-size="15.5" fill="#333">Insertion</text>
+<text x="269.71" y="69" font-size="15.5" fill="#333">Mise en page</text>
+<text x="390.41499999999996" y="69" font-size="15.5" fill="#333">Formules</text>
+<text x="482.44499999999994" y="69" font-size="15.5" fill="#333">Données</text>
+<text x="568.275" y="69" font-size="15.5" fill="#333">Révision</text>
+<text x="655.345" y="69" font-size="15.5" fill="#333">Affichage</text>
+<text x="816.4623750000001" y="69" font-size="15.5" fill="#185c37" class="b" text-anchor="middle">Mon nouvel onglet</text>
+<rect x="747.22" y="78" width="138.48475" height="3" rx="1.500" fill="#217346"/>
+<rect x="12" y="90" width="1128" height="140" rx="8" fill="#fff" stroke="#d6d6d6"/>
+<g class="v81"><rect x="28" y="98" width="96" height="98" rx="5" fill="#e6f2eb" stroke="#9fcdb2"/></g>
+<g transform="translate(53,106) scale(1.4375)"><path d="M7 2h12l7 7v21H7z" fill="#fff" stroke="#5c6670" stroke-width="1.600"/><path d="M19 2v7h7" fill="none" stroke="#5c6670" stroke-width="1.600"/></g>
+<text x="76" y="181" font-size="16" fill="#262626" text-anchor="middle">Nouveau</text>
+<g transform="translate(144,106) scale(0.6875)"><path d="M4 14h7v15H4z" fill="#5f6b76"/><path d="M12.500 4h7v25h-7z" fill="#2b88d8"/><path d="M21 10h7v19h-7z" fill="#21a366"/></g>
+<text x="174" y="123" font-size="16" fill="#262626">Rapports<tspan dx="7" font-size="22">▾</tspan></text>
+<text x="152" y="220" font-size="14" fill="#555" text-anchor="middle">Commandes</text>
+<path d="M286.500 98V222" stroke="#d6d6d6"/>
+<rect x="50" y="274" width="1102" height="304" fill="#fff"/><rect x="51" y="275" width="495" height="29" fill="#217346"/><path d="M50.5 246V578M174.5 246V578M298.5 246V578M422.5 246V578M546.5 246V578M670.5 246V578M794.5 246V578M918.5 246V578M1042.5 246V578M0 274.5H1152M0 304.5H1152M0 334.5H1152M0 364.5H1152M0 394.5H1152M0 424.5H1152M0 454.5H1152M0 484.5H1152M0 514.5H1152M0 544.5H1152M0 574.5H1152" stroke="#dcdcdc" fill="none"/>
+<text x="112" y="265" font-size="13.5" fill="#666" text-anchor="middle">A</text>
+<text x="236" y="265" font-size="13.5" fill="#666" text-anchor="middle">B</text>
+<text x="360" y="265" font-size="13.5" fill="#666" text-anchor="middle">C</text>
+<text x="484" y="265" font-size="13.5" fill="#666" text-anchor="middle">D</text>
+<text x="608" y="265" font-size="13.5" fill="#666" text-anchor="middle">E</text>
+<text x="732" y="265" font-size="13.5" fill="#666" text-anchor="middle">F</text>
+<text x="856" y="265" font-size="13.5" fill="#666" text-anchor="middle">G</text>
+<text x="980" y="265" font-size="13.5" fill="#666" text-anchor="middle">H</text>
+<text x="1104" y="265" font-size="13.5" fill="#666" text-anchor="middle">I</text>
+<text x="25" y="295" font-size="13.5" fill="#666" text-anchor="middle">1</text>
+<text x="25" y="325" font-size="13.5" fill="#666" text-anchor="middle">2</text>
+<text x="25" y="355" font-size="13.5" fill="#666" text-anchor="middle">3</text>
+<text x="25" y="385" font-size="13.5" fill="#666" text-anchor="middle">4</text>
+<text x="25" y="415" font-size="13.5" fill="#666" text-anchor="middle">5</text>
+<text x="25" y="445" font-size="13.5" fill="#666" text-anchor="middle">6</text>
+<text x="25" y="475" font-size="13.5" fill="#666" text-anchor="middle">7</text>
+<text x="25" y="505" font-size="13.5" fill="#666" text-anchor="middle">8</text>
+<text x="25" y="535" font-size="13.5" fill="#666" text-anchor="middle">9</text>
+<text x="25" y="565" font-size="13.5" fill="#666" text-anchor="middle">10</text>
+<text x="60" y="295" font-size="15" fill="#fff" class="b">Produit</text>
+<text x="288" y="295" font-size="15" fill="#fff" class="b" text-anchor="end">Janvier</text>
+<text x="412" y="295" font-size="15" fill="#fff" class="b" text-anchor="end">Février</text>
+<text x="536" y="295" font-size="15" fill="#fff" class="b" text-anchor="end">Mars</text>
+<text x="60" y="325" font-size="15" fill="#262626">Claviers</text>
+<text x="288" y="325" font-size="15" fill="#262626" text-anchor="end">1 240</text>
+<text x="412" y="325" font-size="15" fill="#262626" text-anchor="end">1 310</text>
+<text x="536" y="325" font-size="15" fill="#262626" text-anchor="end">1 480</text>
+<text x="60" y="355" font-size="15" fill="#262626">Écrans</text>
+<text x="288" y="355" font-size="15" fill="#262626" text-anchor="end">2 860</text>
+<text x="412" y="355" font-size="15" fill="#262626" text-anchor="end">2 540</text>
+<text x="536" y="355" font-size="15" fill="#262626" text-anchor="end">3 120</text>
+<text x="60" y="385" font-size="15" fill="#262626">Souris</text>
+<text x="288" y="385" font-size="15" fill="#262626" text-anchor="end">760</text>
+<text x="412" y="385" font-size="15" fill="#262626" text-anchor="end">820</text>
+<text x="536" y="385" font-size="15" fill="#262626" text-anchor="end">905</text>
+<text x="60" y="415" font-size="15" fill="#262626">Casques</text>
+<text x="288" y="415" font-size="15" fill="#262626" text-anchor="end">1 130</text>
+<text x="412" y="415" font-size="15" fill="#262626" text-anchor="end">990</text>
+<text x="536" y="415" font-size="15" fill="#262626" text-anchor="end">1 260</text>
+<rect y="578" width="1152" height="28" fill="#f0f0f0"/>
+<text x="16" y="597" font-size="13" fill="#555">Prêt</text></g>
+<g transform="translate(300,322)"><g class="r83"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1038,274)"><g class="r84"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(290,352)"><g class="r85"><circle r="22" fill="none" stroke="#d87b30" stroke-width="4"/><circle r="12" fill="none" stroke="#d87b30" stroke-width="4"/></g></g>
+<g transform="translate(374,397)"><g class="r86"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1038,274)"><g class="r87"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1038,352)"><g class="r88"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1073,430)"><g class="r89"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(290,352)"><g class="r90"><circle r="22" fill="none" stroke="#d87b30" stroke-width="4"/><circle r="12" fill="none" stroke="#d87b30" stroke-width="4"/></g></g>
+<g transform="translate(374,424)"><g class="r91"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1038,274)"><g class="r92"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1038,352)"><g class="r93"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g transform="translate(1125,152)"><g class="r94"><circle r="22" fill="none" stroke="#21a366" stroke-width="4"/></g></g>
+<g class="mouse"><path d="M0 0V24l6-5 4 10 5-2-4-10h8z" fill="#fff" stroke="#1d2b23" stroke-width="1.800" stroke-linejoin="round"/></g>
+</g></g>
+</svg>
