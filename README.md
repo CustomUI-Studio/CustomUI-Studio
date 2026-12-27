@@ -25,7 +25,7 @@
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
-![Constructeur visuel de CustomUI Studio](docs/capture-constructeur.gif)
+![Démonstration de CustomUI Studio : un ruban Excel composé à la souris, en huit étapes](docs/demonstration.svg)
 
 ## Pourquoi CustomUI Studio ?
 
@@ -88,6 +88,8 @@ Les menus clic droit demandent le format CustomUI 2009.
 
 ### Code VBA généré
 
+![Démonstration des callbacks VBA : code préparé, contrôlé et complété, en six étapes](docs/callbacks-vba.svg)
+
 - **Module `RibbonDESIGNER` prêt à l'emploi** : chaque callback a la bonne signature, avec des exemples en commentaire.
 - **Votre code VBA gardé** : lisez le code du classeur (ou des fichiers `.bas`) ; `RibbonDESIGNER` est complété avec les seuls callbacks manquants, et la signature de chaque callback est contrôlée. Sur demande, ce code est joint au projet `.cuis` ou au modèle, pour être retrouvé à la réouverture.
 - **Remplacement en une macro** : `RemplacerModuleRibbonDESIGNER` sauvegarde l'ancien module, puis importe le nouveau dans votre projet VBA.
@@ -106,7 +108,7 @@ Les menus clic droit demandent le format CustomUI 2009.
 
 ### Assistant IA contrôlé
 
-![Aperçu Assistant IA](docs/Capture-AssistantIA.png)
+![Démonstration de l’Assistant IA : de la demande au ruban, en sept étapes](docs/assistant-ia.svg)
 
 - **Décrivez ce que vous voulez** : l'application prépare une demande à coller dans l'outil d'IA de votre choix, puis vérifie sa réponse avant toute modification.
 - **Trois cibles** : le ruban et ses menus clic droit, un onglet contextuel (vous choisissez le jeu : tableau, graphique, image…) ou le menu Fichier (Backstage), dont l'assistant affiche la liste telle qu'Excel la montrera. Une demande porte sur une seule cible.
