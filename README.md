@@ -65,7 +65,7 @@ CustomUI Studio règle le problème à la source. Vous construisez le ruban visu
 - **Compatibilité affichée** : pour la version d'Excel visée, chaque commande, icône et menu porte un badge « vérifié », « documenté » ou « inconnu », et un rapport résume le projet.
 - **En français ou en anglais** : la langue se choisit au premier lancement et se change à tout moment.
 
-![Aperçu du ruban en direct](docs/apercu-ruban.png)
+![Démonstration de l’aperçu du ruban : raccourcis Alt, onglet contextuel, langue et comparaison avec Excel, en cinq étapes](docs/apercu-ruban.svg)
 
 ### Projets, composants et modèles
 
@@ -84,7 +84,7 @@ CustomUI Studio règle le problème à la source. Vous construisez le ruban visu
 
 Les menus clic droit demandent le format CustomUI 2009.
 
-![Aperçu d'un menu clic droit](docs/capture-menu-clic-droit.png)
+![Démonstration du menu clic droit : de l’éditeur à Excel, en six étapes](docs/menu-clic-droit.svg)
 
 ### Code VBA généré
 
@@ -123,7 +123,7 @@ Les menus clic droit demandent le format CustomUI 2009.
 - **Panneau « Problèmes » dans le Constructeur visuel** : les erreurs s'affichent pendant la construction ; un clic sélectionne l'élément concerné.
 - **Éditeur XML synchronisé** avec l'interface.
 
-![Éditeur XML et panneau Problèmes](docs/capture-editeur-xml.png)
+![Démonstration de l’éditeur XML et du panneau Problèmes : erreurs soulignées, expliquées puis corrigées, en six étapes](docs/editeur-xml.svg)
 
 ## Votre classeur est respecté
 
