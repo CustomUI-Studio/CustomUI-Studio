@@ -25,7 +25,7 @@
   · <a href="https://apps.microsoft.com/detail/9PH54K3T7TCT"><b>Microsoft Store</b></a>
 </p>
 
-![CustomUI Studio visual builder](docs/capture-constructeur.en.png)
+![CustomUI Studio demonstration: an Excel ribbon built with a mouse, in eight steps](docs/demonstration.en.svg)
 
 ## Why CustomUI Studio?
 
@@ -53,10 +53,10 @@ CustomUI Studio solves the problem at the source. You build the ribbon visually,
 - **Two ribbon formats**: CustomUI 2006 (Office 2007) and CustomUI 2009 (Office 2010 and later).
 - **Contextual tabs and Backstage**: extend the tabs Excel displays for a table, chart, or picture, and design the File menu (Backstage) directly in the editor with a preview close to Excel 365: built-in Excel commands, visibility toggles, renames, and placement of every added item. A File menu can also be saved to the library as a reusable component; the "Backstage – Administration" component is included.
 
-  ![Backstage preview](docs/Capture-BackStage.en.png)
+  ![Backstage demonstration in CustomUI Studio: from the customUI.xml file to the preview, in seven steps](docs/backstage-editeur.en.svg)
   [View generated XML code](docs/customUI.xml)
 
-  ![Aperçu Excel](docs/Backstage.gif)
+  ![Backstage demonstration in Excel: an administration page, locked then unlocked, in six steps](docs/backstage-excel.en.svg)
 
 - **Quick Access Toolbar (QAT)**: add built-in Excel commands, your own buttons, and separators, displayed whenever the workbook is active (or across all workbooks for an `.xlam` add-in). The app reminds you of Excel's requirements (`startFromScratch`) and offers to keep Undo and Redo, which a custom workbook QAT otherwise replaces.
 - **Built-in Excel tabs and groups**: add your own groups inside Home or any other built-in Excel tab, hide a built-in tab or group, copy any built-in Excel group into your custom tab (every group from every tab, rendered in the preview just like Excel), and position your tabs and groups before or after Excel's built-in ones. Keyboard shortcuts (keytips) and display settings (disabled, icon-only, gallery columns…) are available in the inspector.
@@ -65,7 +65,7 @@ CustomUI Studio solves the problem at the source. You build the ribbon visually,
 - **Displayed compatibility**: for the target Excel version, every command, icon, and menu carries a "verified", "documented", or "unknown" badge, and a summary report covers the whole project.
 - **In English or French**: choose your language on first launch and switch at any time.
 
-![Live ribbon preview](docs/apercu-ruban.en.png)
+![Ribbon preview demonstration: Alt shortcuts, contextual tab, language and comparison with Excel, in five steps](docs/apercu-ruban.en.svg)
 
 ### Projects, components, and templates
 
@@ -84,9 +84,11 @@ CustomUI Studio solves the problem at the source. You build the ribbon visually,
 
 Right-click context menus require the CustomUI 2009 format.
 
-![Right-click menu preview](docs/capture-menu-clic-droit.en.png)
+![Right-click menu demonstration: from the editor to Excel, in six steps](docs/menu-clic-droit.en.svg)
 
 ### Generated VBA code
+
+![VBA callbacks demonstration: code prepared, checked and completed, in six steps](docs/callbacks-vba.en.svg)
 
 - **Ready-to-use `RibbonDESIGNER` module**: every callback has the exact signature, complete with commented usage examples.
 - **Your VBA code kept**: read the workbook code (or `.bas` files); `RibbonDESIGNER` is completed with the missing callbacks only, and the signature of every callback is checked. On request, this code is attached to the `.cuis` project or template, so it comes back when the project is reopened.
@@ -106,7 +108,7 @@ Right-click context menus require the CustomUI 2009 format.
 
 ### Controlled AI Assistant
 
-![AI Assistant preview](docs/Capture-AssistantIA.en.png)
+![AI Assistant demonstration: from request to ribbon, in seven steps](docs/assistant-ia.en.svg)
 
 - **Describe what you want**: the app prepares a structured prompt to paste into the AI tool of your choice, then validates its response before applying any changes.
 - **Three targets**: the main ribbon and its right-click menus, a contextual tab set (table, chart, picture…), or the File menu (Backstage), for which the assistant lists items just as Excel displays them. Each request targets one area at a time.
@@ -121,7 +123,7 @@ Right-click context menus require the CustomUI 2009 format.
 - **"Issues" panel in the Visual Builder**: errors appear live as you build; clicking an issue selects the corresponding element.
 - **Synchronized XML editor** linked with the visual interface.
 
-![XML editor and Issues panel](docs/capture-editeur-xml.en.png)
+![XML editor and Problems panel demonstration: errors underlined, explained then fixed, in six steps](docs/editeur-xml.en.svg)
 
 ## Your workbook is respected
 
