@@ -53,10 +53,10 @@ CustomUI Studio règle le problème à la source. Vous construisez le ruban visu
 - **Deux formats de ruban** : CustomUI 2006 (Office 2007) et CustomUI 2009 (Office 2010 et versions suivantes).
 - **Onglets contextuels et Backstage** : complétez les onglets qu'Excel affiche pour un tableau, un graphique ou une image, et construisez le menu Fichier (Backstage) dans l'éditeur, avec un aperçu proche d'Excel 365 : commandes d'Excel, masquages, renommages et place de chaque élément ajouté. Un menu Fichier se range aussi dans la bibliothèque comme composant ; le composant « Backstage – Administration » est fourni.
 
-  ![Aperçu du backstage](docs/Capture-BackStage.png)
+  ![Démonstration du Backstage dans CustomUI Studio : du fichier customUI.xml à l’aperçu, en sept étapes](docs/backstage-editeur.svg)
   [Voir le code XML généré](docs/customUI.xml)
   
-  ![Aperçu Excel](docs/Backstage.gif)
+  ![Démonstration du Backstage dans Excel : une page d’administration verrouillée puis activée, en six étapes](docs/backstage-excel.svg)
   
 - **Barre d'outils Accès rapide** : ajoutez des commandes d'Excel, vos propres boutons et des séparateurs, affichés quand le classeur est actif (ou dans tous les classeurs pour un complément `.xlam`). L'application rappelle ce qu'Excel exige (`startFromScratch`) et propose de garder Annuler et Refaire, que la barre du classeur remplace.
 - **Onglets et groupes d'Excel** : ajoutez vos groupes dans Accueil ou un autre onglet d'Excel, masquez un onglet ou un groupe d'Excel, copiez dans votre onglet n'importe quel groupe d'Excel (tous les groupes de chaque onglet, dessinés dans l'aperçu comme dans Excel), et placez vos onglets et groupes avant ou après ceux d'Excel. Raccourcis clavier et réglages d'affichage (grisé, image seule, colonnes de galerie…) dans l'inspecteur.
@@ -108,7 +108,7 @@ Les menus clic droit demandent le format CustomUI 2009.
 
 ### Assistant IA contrôlé
 
-![Démonstration de l’Assistant IA : de la demande au ruban, en sept étapes](/assistant-ia.svg)
+![Démonstration de l’Assistant IA : de la demande au ruban, en sept étapes](docs/assistant-ia.svg)
 
 - **Décrivez ce que vous voulez** : l'application prépare une demande à coller dans l'outil d'IA de votre choix, puis vérifie sa réponse avant toute modification.
 - **Trois cibles** : le ruban et ses menus clic droit, un onglet contextuel (vous choisissez le jeu : tableau, graphique, image…) ou le menu Fichier (Backstage), dont l'assistant affiche la liste telle qu'Excel la montrera. Une demande porte sur une seule cible.
