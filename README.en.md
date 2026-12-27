@@ -39,6 +39,255 @@ CustomUI Studio solves the problem at the source. You build the ribbon visually,
 | :--- | :--- | :--- |
 | Open your `.xlsx`, `.xlsm` workbook or `.xlam` add-in, or start from a blank ribbon or template. | Add tabs, groups, and controls, pick their icons, and adjust their properties. The preview updates live. | The ribbon is written into the workbook, and the matching VBA module is ready to import. |
 
+## Tutorials
+
+27 animated tutorials, from building in the editor to the result in Excel. Expand a topic, then the tutorial of your choice.
+
+<details>
+<summary><b>Getting started</b> (3 tutorials)</summary>
+
+<blockquote>
+
+<details>
+<summary>A complete ribbon from a template — 15 seconds</summary>
+
+![Animated tutorial: a complete ribbon from a template](docs/tuto-modeles.en.svg)
+
+</details>
+
+<details>
+<summary>A tab with the AI assistant — 30 seconds</summary>
+
+![Animated tutorial: a tab with the AI assistant](docs/tuto-assistant-ia.en.svg)
+
+</details>
+
+<details>
+<summary>A button group — 30 seconds</summary>
+
+![Animated tutorial: a button group](docs/tuto-groupe-de-boutons.en.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Buttons and menus</b> (6 tutorials)</summary>
+
+<blockquote>
+
+<details>
+<summary>A toggle button with two images — 30 seconds</summary>
+
+![Animated tutorial: a toggle button with two images](docs/tuto-bouton-bascule.en.svg)
+
+</details>
+
+<details>
+<summary>A split button — 30 seconds</summary>
+
+![Animated tutorial: a split button](docs/tuto-bouton-fractionne.en.svg)
+
+</details>
+
+<details>
+<summary>A radio group — 20 seconds</summary>
+
+![Animated tutorial: a radio group](docs/tuto-boutons-radio.en.svg)
+
+</details>
+
+<details>
+<summary>A menu — 25 seconds</summary>
+
+![Animated tutorial: a menu](docs/tuto-menu.en.svg)
+
+</details>
+
+<details>
+<summary>A dynamic menu — 10 seconds</summary>
+
+![Animated tutorial: a dynamic menu](docs/tuto-menu-dynamique.en.svg)
+
+</details>
+
+<details>
+<summary>A dialog launcher — 10 seconds</summary>
+
+![Animated tutorial: a dialog launcher](docs/tuto-lanceur-de-dialogue.en.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Lists, input and layout</b> (9 tutorials)</summary>
+
+<blockquote>
+
+<details>
+<summary>A drop-down list — 25 seconds</summary>
+
+![Animated tutorial: a drop-down list](docs/tuto-liste-deroulante.en.svg)
+
+</details>
+
+<details>
+<summary>A ComboBox — 25 seconds</summary>
+
+![Animated tutorial: a ComboBox](docs/tuto-combobox.en.svg)
+
+</details>
+
+<details>
+<summary>A three-column image gallery — 60 seconds</summary>
+
+![Animated tutorial: a three-column image gallery](docs/tuto-galerie.en.svg)
+
+</details>
+
+<details>
+<summary>An edit box — 15 seconds</summary>
+
+![Animated tutorial: an edit box](docs/tuto-zone-de-texte.en.svg)
+
+</details>
+
+<details>
+<summary>A check box — 12 seconds</summary>
+
+![Animated tutorial: a check box](docs/tuto-case-a-cocher.en.svg)
+
+</details>
+
+<details>
+<summary>A date picker — 20 seconds</summary>
+
+![Animated tutorial: a date picker](docs/tuto-selecteur-date.en.svg)
+
+</details>
+
+<details>
+<summary>A value stepper — 25 seconds</summary>
+
+![Animated tutorial: a value stepper](docs/tuto-reglage-valeur.en.svg)
+
+</details>
+
+<details>
+<summary>A label — 15 seconds</summary>
+
+![Animated tutorial: a label](docs/tuto-libelle.en.svg)
+
+</details>
+
+<details>
+<summary>A horizontal box — 20 seconds</summary>
+
+![Animated tutorial: a horizontal box](docs/tuto-conteneur-horizontal.en.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Images and Excel commands</b> (3 tutorials)</summary>
+
+<blockquote>
+
+<details>
+<summary>Your images on your buttons — 30 seconds</summary>
+
+![Animated tutorial: your images on your buttons](docs/tuto-bibliotheque-images.en.svg)
+
+</details>
+
+<details>
+<summary>Office icons on your buttons — 30 seconds</summary>
+
+![Animated tutorial: Office icons on your buttons](docs/tuto-bibliotheque-imagemso.en.svg)
+
+</details>
+
+<details>
+<summary>Excel commands in your ribbon — 25 seconds</summary>
+
+![Animated tutorial: Excel commands in your ribbon](docs/tuto-catalogue-idmso.en.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>Other areas of Excel</b> (4 tutorials)</summary>
+
+<blockquote>
+
+<details>
+<summary>The Quick Access Toolbar — 20 seconds</summary>
+
+![Animated tutorial: the Quick Access Toolbar](docs/tuto-barre-acces-rapide.en.svg)
+
+</details>
+
+<details>
+<summary>Your command in Excel's right-click menu — 30 seconds</summary>
+
+![Animated tutorial: your command in Excel's right-click menu](docs/tuto-menus-contextuels.en.svg)
+
+</details>
+
+<details>
+<summary>A contextual tab — 25 seconds</summary>
+
+![Animated tutorial: a contextual tab](docs/tuto-onglets-contextuels.en.svg)
+
+</details>
+
+<details>
+<summary>A File menu page (Backstage) — 35 seconds</summary>
+
+![Animated tutorial: a File menu page (Backstage)](docs/tuto-backstage.en.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>XML and VBA</b> (2 tutorials)</summary>
+
+<blockquote>
+
+<details>
+<summary>Create a button by writing the XML — 35 seconds</summary>
+
+![Animated tutorial: create a button by writing the XML](docs/tuto-editeur-xml.en.svg)
+
+</details>
+
+<details>
+<summary>Link a button to your macro — 25 seconds</summary>
+
+![Animated tutorial: link a button to your macro](docs/tuto-callbacks-vba.en.svg)
+
+</details>
+
+</blockquote>
+
+</details>
+
+The time shown is for building in the editor. Saving to the workbook and importing the VBA module into Excel come on top.
+
 ## Features
 
 ### Build the ribbon
