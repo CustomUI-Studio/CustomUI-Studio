@@ -447,3 +447,7 @@ CustomUI Studio is available on the [Microsoft Store](https://apps.microsoft.com
 - **License**: freeware, closed source. See [LICENCE.txt](LICENCE.txt).
 
 © 2026 Régis DEVAUX — All rights reserved.
+
+## Bonus: a collection of over 1,400 buttons for your workbooks.
+
+Download the Zip archive from docs/Bouton-Excel.zip
