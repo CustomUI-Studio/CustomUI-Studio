@@ -450,5 +450,6 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 
 ## Bonus, un lot de plus de 1400 boutons pour vos classeurs.
 
-![Tutoriel animé : la barre d'accès rapide](docs/Bouton-Excel.zip)
+Télécharger l'archive Zip dans docs/Bouton-Excel.zip
+
 
