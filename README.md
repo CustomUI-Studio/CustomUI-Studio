@@ -447,3 +447,5 @@ CustomUI Studio est disponible sur le [Microsoft Store](https://apps.microsoft.c
 - **Licence** : logiciel gratuit (freeware), code source non publié. Voir [LICENCE.txt](LICENCE.txt).
 
 © 2026 Régis DEVAUX — Tous droits réservés.
+
+## Bonus, un lot de plus de 1400 boutons pour vos classeurs.
